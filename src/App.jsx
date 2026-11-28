@@ -99,6 +99,7 @@ const Hero = ({ onExplore }) => {
           <button type="button" className="glass-tab" onClick={onExplore}>Explore the App <span className="glass-arrow">&rarr;</span></button>
           <a className="glass-tab" href="/fademedia">Fade Media <span className="glass-arrow">&rarr;</span></a>
         </div>
+        <a className="hero-beta-link" href="/beta">Join the beta <span aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
     </section>
@@ -858,6 +859,8 @@ a { color:inherit; }
 .glass-arrow { opacity:0.7; transition:transform 0.25s ease; }
 .glass-tab:hover .glass-arrow { transform:translateX(3px); }
 @media(max-width:480px) { .hero-tabs{flex-direction:column; width:100%; max-width:320px; margin-left:auto; margin-right:auto;} .glass-tab{justify-content:center;} }
+.hero-beta-link { display:inline-flex; align-items:center; gap:0.45rem; margin-top:1.15rem; font-family:'IBM Plex Mono',monospace; font-weight:700; font-size:0.78rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--slip-paper); text-decoration:none; border-bottom:1px solid rgba(244,242,234,0.45); padding-bottom:0.12rem; }
+.hero-beta-link:hover { color:#fff; border-bottom-color:#fff; }
 
 /* ===== Carbon slip tokens (source: shared/design-tokens.json · colors.slip) ===== */
 :root {

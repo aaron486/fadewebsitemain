@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en" class="ua-other">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Join the Fade beta</title>
+<meta name="description" content="Track your bets, and see what your friends and the sharps are on, the moment they place them. Join the Fade beta on iPhone." />
+<link rel="canonical" href="https://www.fade.bet/beta" />
+<meta name="theme-color" content="#050507" />
+<meta name="color-scheme" content="dark" />
+<meta name="robots" content="index,follow" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Fade" />
+<meta property="og:title" content="Join the Fade beta" />
+<meta property="og:description" content="Track your bets, and see what your friends and the sharps are on, the moment they place them. Join the Fade beta on iPhone." />
+<meta property="og:url" content="https://www.fade.bet/beta" />
+<meta property="og:image" content="https://www.fade.bet/assets/og-beta.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Fade. Bet together." />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Join the Fade beta" />
+<meta name="twitter:description" content="Track your bets, and see what your friends and the sharps are on, the moment they place them. Join the Fade beta on iPhone." />
+<meta name="twitter:image" content="https://www.fade.bet/assets/og-beta.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<script>
+  (function () {
+    var ua = navigator.userAgent || '';
+    var iOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var android = /Android/i.test(ua);
+    var root = document.documentElement;
+    root.classList.remove('ua-other', 'ua-ios', 'ua-android');
+    root.classList.add(iOS ? 'ua-ios' : android ? 'ua-android' : 'ua-other');
+  })();
+</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+
+<style>
+  :root {
+    --paper: #F4F2EA;
+    --paper-dim: rgba(244, 242, 234, 0.72);
+    --paper-faint: rgba(244, 242, 234, 0.45);
+    --ink: #050507;
+    --carbon: #141412;
+    --line: rgba(244, 242, 234, 0.16);
+    --tail: #2F52E0;
+    --hot: #F0B4AE;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    min-height: 100vh;
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: var(--ink);
+    color: var(--paper);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body::before {
+    content: '';
+    position: fixed;
+    inset: auto;
+    top: -8rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(920px, 120vw);
+    height: 520px;
+    background: radial-gradient(ellipse at center, rgba(47, 82, 224, 0.22) 0%, rgba(47, 82, 224, 0.05) 42%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  a { color: inherit; }
+  button, input { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--paper); outline-offset: 3px; }
+  .wrap {
+    position: relative;
+    z-index: 1;
+    width: min(1080px, 100%);
+    margin: 0 auto;
+    padding: calc(1.1rem + env(safe-area-inset-top)) 1.25rem calc(2rem + env(safe-area-inset-bottom));
+  }
+  .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+  }
+  .brand { display: flex; align-items: center; text-decoration: none; }
+  .brand svg { display: block; height: 28px; width: auto; }
+  .tag {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--paper-dim);
+  }
+  .layout { display: block; }
+  .eyebrow {
+    display: inline-block;
+    margin-bottom: 0.85rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--paper-dim);
+  }
+  h1 {
+    font-family: 'Anton', 'Arial Narrow', Impact, sans-serif;
+    font-weight: 400;
+    font-size: clamp(2.45rem, 9.2vw, 4.6rem);
+    line-height: 0.92;
+    letter-spacing: 0.01em;
+    text-wrap: balance;
+    max-width: 14em;
+    margin-bottom: 1rem;
+  }
+  .sub {
+    max-width: 38rem;
+    margin-bottom: 1.35rem;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--paper-dim);
+  }
+  .bullets { list-style: none; display: grid; gap: 0.7rem; margin-bottom: 1.5rem; }
+  .bullets li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    font-size: 0.92rem;
+    font-weight: 500;
+    line-height: 1.45;
+  }
+  .bullets li::before {
+    content: '';
+    flex: 0 0 auto;
+    width: 0.55rem;
+    height: 0.55rem;
+    margin-top: 0.4rem;
+    background: var(--tail);
+    box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.45);
+  }
+  .card {
+    background: rgba(244, 242, 234, 0.04);
+    border: 1.5px solid var(--line);
+    border-radius: 6px;
+    box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.45);
+    padding: 1rem;
+  }
+  .gate {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    min-height: 48px;
+    padding: 0.35rem 0.15rem 0.15rem;
+    font-size: 0.92rem;
+    font-weight: 600;
+    line-height: 1.4;
+    cursor: pointer;
+  }
+  .gate input {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 1.35rem;
+    height: 1.35rem;
+    margin-top: 0.05rem;
+    flex: 0 0 auto;
+    border: 2px solid var(--paper);
+    border-radius: 3px;
+    background: transparent;
+    display: grid;
+    place-content: center;
+  }
+  .gate input::after {
+    content: '';
+    width: 0.3rem;
+    height: 0.55rem;
+    border: solid var(--carbon);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg) translate(-1px, -1px) scale(0);
+  }
+  .gate input:checked { background: var(--paper); }
+  .gate input:checked::after { transform: rotate(45deg) translate(-1px, -1px) scale(1); }
+  .hint {
+    margin: 0.35rem 0 0.9rem;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    color: var(--paper-faint);
+  }
+  .card.needs-gate .hint { color: var(--hot); }
+  .panel-ios, .panel-android { display: none; }
+  html.ua-ios .panel-ios { display: block; }
+  html.ua-android .panel-android { display: block; }
+  html.ua-other .panel-ios,
+  html.ua-other .panel-android { display: block; }
+  html.show-ios .panel-ios { display: block; }
+  html.ua-other .panel-android,
+  html.show-ios .panel-android {
+    margin-top: 1.15rem;
+    padding-top: 1.15rem;
+    border-top: 1px solid var(--line);
+  }
+  html.ua-android.show-ios .iphone-escape { display: none; }
+  .cta, .submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 52px;
+    padding: 0.85rem 1rem;
+    border-radius: 6px;
+    border: 2px solid rgba(244, 242, 234, 0.28);
+    background: transparent;
+    color: rgba(244, 242, 234, 0.4);
+    box-shadow: none;
+    font-weight: 700;
+    font-size: 0.92rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .card.is-armed .cta,
+  .card.is-armed .submit {
+    background: var(--paper);
+    color: var(--carbon);
+    border-color: var(--paper);
+    box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.55);
+  }
+  .card.is-armed .cta:hover,
+  .card.is-armed .submit:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.6); }
+  .wait-kicker {
+    margin-bottom: 0.35rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--paper);
+  }
+  .wait-copy {
+    margin-bottom: 0.85rem;
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: var(--paper-dim);
+  }
+  .field { display: block; margin-bottom: 0.7rem; }
+  .field span {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--paper-faint);
+  }
+  .field input {
+    width: 100%;
+    min-height: 48px;
+    padding: 0.75rem 0.8rem;
+    font-size: 16px;
+    background: rgba(0, 0, 0, 0.35);
+    border: 1.5px solid var(--line);
+    border-radius: 6px;
+    outline: none;
+  }
+  .field input:focus { border-color: var(--paper); }
+  .hp {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .status { min-height: 1.2rem; margin-top: 0.7rem; font-size: 0.8rem; line-height: 1.45; }
+  .status.ok { color: #B7E4C7; }
+  .status.err { color: var(--hot); }
+  .iphone-escape { display: none; margin-top: 0.85rem; font-size: 0.78rem; color: var(--paper-dim); }
+  html.ua-android .iphone-escape { display: block; }
+  .text-btn {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--paper);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+  .steps { margin-top: 0.9rem; }
+  .steps h2 {
+    margin-bottom: 0.75rem;
+    font-family: 'Anton', 'Arial Narrow', Impact, sans-serif;
+    font-weight: 400;
+    font-size: 1.65rem;
+    letter-spacing: 0.02em;
+    line-height: 1;
+  }
+  .steps ol { list-style: none; display: grid; gap: 0.75rem; }
+  .steps li { display: flex; gap: 0.75rem; align-items: flex-start; }
+  .step-no {
+    flex: 0 0 auto;
+    width: 1.7rem;
+    height: 1.7rem;
+    display: grid;
+    place-items: center;
+    border: 1.5px solid var(--paper);
+    border-radius: 4px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.45);
+  }
+  .steps p { font-size: 0.84rem; line-height: 1.5; color: var(--paper-dim); }
+  .steps a { color: var(--paper); text-underline-offset: 0.15em; }
+  .fine {
+    margin-top: 0.55rem;
+    font-size: 0.72rem;
+    color: var(--paper-faint);
+  }
+  .fine a { text-decoration: underline; text-underline-offset: 0.15em; }
+  .footer {
+    margin-top: 2.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.75rem;
+    line-height: 1.6;
+    color: var(--paper-faint);
+  }
+  .footer a { color: var(--paper-dim); text-decoration: underline; text-underline-offset: 0.15em; }
+  .footer p + p { margin-top: 0.45rem; }
+  .copy-line { letter-spacing: 0.04em; }
+  noscript .card { margin-top: 1rem; }
+  @media (min-width: 880px) {
+    .wrap { padding-top: calc(1.5rem + env(safe-area-inset-top)); }
+    .brand svg { height: 34px; }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+      gap: 3rem;
+      align-items: start;
+    }
+    .copy { padding-top: 1.5rem; }
+    h1 { font-size: clamp(3.4rem, 5vw, 4.8rem); }
+    .sub { font-size: 1.02rem; }
+    .bullets { margin-bottom: 0; }
+    .card { padding: 1.2rem 1.2rem 1.15rem; }
+    .action { position: sticky; top: 1.25rem; }
+  }
+  @media (max-width: 380px) {
+    h1 { font-size: 2.4rem; }
+    .tag { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .cta, .submit { transition: none; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .card.shake { animation: nudge 0.35s ease; }
+    @keyframes nudge {
+      20% { transform: translateX(-3px); }
+      40% { transform: translateX(3px); }
+      60% { transform: translateX(-2px); }
+      80% { transform: translateX(2px); }
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/" aria-label="Fade home">
+      <svg viewBox="80 420 840 170" height="28" fill="#F4F2EA" aria-hidden="true"><polygon points="231.7,573.7 370,426.3 430.5,426.3 468.8,573.7 348.9,573.7 348.9,541.4 403.7,541.4 390,488.4 304,573.7"/><path d="M684,426.3H517l-48.2,147.4H634l22.9-14.7l36.9-113.3L684,426.3z M596.5,541.8H547l26.9-82.6h49.5L596.5,541.8z"/><polygon points="775.7,459.1 766.2,488.2 848.3,488.2 840.5,511.8 758.5,511.8 748.7,541.8 858.7,541.8 848.3,573.7 674.4,573.7 722.4,426.3 896.3,426.3 885.6,459.1"/><polygon points="207,458.6 197.7,487.8 275.6,488.4 254.3,511 190.1,511 169.9,573.7 103.7,573.7 151.8,426.3 333.8,426.3 303.2,458.9"/></svg>
+    </a>
+    <p class="tag">Bet together</p>
+  </header>
+
+  <main class="layout">
+    <div class="copy">
+      <p class="eyebrow">iPhone beta</p>
+      <h1>Your group chat's bets.<br />All in one place.</h1>
+      <p class="sub">Track your bets, and see what your friends and the sharps are on, the moment they place them. Join the Fade beta on iPhone.</p>
+      <ul class="bullets">
+        <li>See your crew's bets live</li>
+        <li>Track your record, win or fade</li>
+        <li>Follow big names and sharp cappers</li>
+      </ul>
+    </div>
+
+    <div class="action">
+      <div class="card" id="gate-card">
+        <label class="gate">
+          <input id="age-gate" type="checkbox" name="age" />
+          <span>I'm 21 or older and in the US</span>
+        </label>
+        <p class="hint" id="gate-hint">Required. The beta is for people 21 or older in the United States.</p>
+
+        <div class="panel-ios">
+          <button type="button" class="cta" id="join" aria-disabled="true" aria-describedby="gate-hint">Join the iPhone beta</button>
+        </div>
+
+        <div class="panel-android">
+          <form id="waitlist" novalidate>
+            <p class="wait-kicker">Android coming soon</p>
+            <p class="wait-copy">The beta is on iPhone first. Leave your email and we'll tell you when Android is ready.</p>
+            <div class="hp" aria-hidden="true">
+              <label for="website">Website</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+            <label class="field" for="email">
+              <span>Email</span>
+              <input id="email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="you@email.com" required />
+            </label>
+            <button type="submit" class="submit" id="waitlist-btn" aria-disabled="true" aria-describedby="gate-hint">Notify me</button>
+            <p class="status" id="waitlist-status" role="status" aria-live="polite"></p>
+            <p class="iphone-escape">On an iPhone? <button type="button" class="text-btn" id="show-ios">Join the beta</button></p>
+          </form>
+        </div>
+      </div>
+
+      <section class="steps" aria-labelledby="steps-title">
+        <h2 id="steps-title">Join in 2 taps</h2>
+        <ol>
+          <li>
+            <span class="step-no">1</span>
+            <p>Install <a href="https://apps.apple.com/app/testflight/id899247664">Apple's free TestFlight app</a>.</p>
+          </li>
+          <li>
+            <span class="step-no">2</span>
+            <p>Tap Join the iPhone beta and accept.</p>
+          </li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>21+ only. Fade is not a sportsbook and does not accept wagers. Gambling problem? Call <a href="tel:18004262537" style="white-space:nowrap">1-800-GAMBLER</a>.</p>
+    <p><a href="/terms">Terms</a> · <a href="/privacy">Privacy</a></p>
+    <p class="copy-line">© 2026 Fade Inc.</p>
+  </footer>
+
+  <noscript>
+    <p class="card" style="margin-top:1rem">Turn on JavaScript to join the iPhone beta or leave your email.</p>
+  </noscript>
+</div>
+
+<script>
+  (function () {
+    var TESTFLIGHT = 'https://testflight.apple.com/join/scH3svgB';
+    var card = document.getElementById('gate-card');
+    var age = document.getElementById('age-gate');
+    var join = document.getElementById('join');
+    var form = document.getElementById('waitlist');
+    var statusEl = document.getElementById('waitlist-status');
+    var showIos = document.getElementById('show-ios');
+    var platform = document.documentElement.classList.contains('ua-ios')
+      ? 'ios'
+      : document.documentElement.classList.contains('ua-android')
+        ? 'android'
+        : 'other';
+
+    function utms() {
+      var params = new URLSearchParams(window.location.search);
+      var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
+      var data = {};
+      for (var i = 0; i < keys.length; i++) {
+        var value = params.get(keys[i]);
+        if (value) data[keys[i]] = value.slice(0, 120);
+      }
+      return data;
+    }
+
+    function syncGate() {
+      var armed = age.checked;
+      card.classList.toggle('is-armed', armed);
+      if (armed) card.classList.remove('needs-gate');
+      join.setAttribute('aria-disabled', armed ? 'false' : 'true');
+      var submit = document.getElementById('waitlist-btn');
+      if (submit) submit.setAttribute('aria-disabled', armed ? 'false' : 'true');
+    }
+
+    function demandGate() {
+      card.classList.remove('shake');
+      void card.offsetWidth;
+      card.classList.add('needs-gate', 'shake');
+      age.focus();
+    }
+
+    function postBeta(payload, beacon) {
+      var body = JSON.stringify(payload);
+      if (beacon && navigator.sendBeacon) {
+        try {
+          var blob = new Blob([body], { type: 'application/json' });
+          if (navigator.sendBeacon('/api/beta', blob)) return Promise.resolve();
+        } catch (err) { /* fetch below */ }
+      }
+      return fetch('/api/beta', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: body,
+        keepalive: true,
+      });
+    }
+
+    function trackClick() {
+      var data = utms();
+      data.platform = platform;
+      try {
+        if (typeof window.va === 'function') {
+          window.va('event', { name: 'beta_join_click', data: data });
+        }
+      } catch (err) { /* analytics is optional */ }
+      postBeta(Object.assign({ kind: 'click', platform: platform, path: location.pathname }, utms()), true);
+    }
+
+    age.addEventListener('change', syncGate);
+
+    join.addEventListener('click', function () {
+      if (!age.checked) {
+        demandGate();
+        return;
+      }
+      if (join.dataset.busy === '1') return;
+      join.dataset.busy = '1';
+      join.setAttribute('aria-disabled', 'true');
+      trackClick();
+      window.location.assign(TESTFLIGHT);
+    });
+
+    if (showIos) {
+      showIos.addEventListener('click', function () {
+        document.documentElement.classList.add('show-ios');
+        join.scrollIntoView({ block: 'center' });
+      });
+    }
+
+    if (form) {
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        if (!age.checked) {
+          demandGate();
+          return;
+        }
+        var email = (document.getElementById('email').value || '').trim();
+        var website = (document.getElementById('website').value || '').trim();
+        statusEl.textContent = '';
+        statusEl.className = 'status';
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          statusEl.textContent = 'Enter a valid email.';
+          statusEl.classList.add('err');
+          document.getElementById('email').focus();
+          return;
+        }
+        var submit = document.getElementById('waitlist-btn');
+        submit.dataset.busy = '1';
+        submit.setAttribute('aria-disabled', 'true');
+        postBeta(Object.assign({
+          kind: 'waitlist',
+          email: email,
+          website: website,
+          platform: platform,
+          path: location.pathname,
+        }, utms()), false)
+          .then(function (response) {
+            if (response && response.ok === false) throw new Error('bad');
+            if (response && typeof response.json === 'function') return response.json();
+            return { ok: true };
+          })
+          .then(function (data) {
+            if (!data || data.ok === false) throw new Error(data && data.error || 'bad');
+            statusEl.textContent = "You're on the list. We'll email you when Android is ready.";
+            statusEl.classList.add('ok');
+            form.reset();
+            syncGate();
+            try {
+              if (typeof window.va === 'function') {
+                window.va('event', { name: 'beta_waitlist_submit', data: Object.assign({ platform: platform }, utms()) });
+              }
+            } catch (err) { /* analytics is optional */ }
+          })
+          .catch(function () {
+            statusEl.textContent = 'Something went wrong. Email info@fade.bet and we will add you.';
+            statusEl.classList.add('err');
+            submit.dataset.busy = '';
+            syncGate();
+          });
+      });
+    }
+
+    syncGate();
+  })();
+</script>
+</body>
+</html>
