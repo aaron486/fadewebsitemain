@@ -4,6 +4,38 @@
   "outputDirectory": "dist",
   "installCommand": "npm install",
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/tiktok",
+      "destination": "/beta?utm_source=tiktok&utm_medium=bio",
+      "statusCode": 307
+    },
+    {
+      "source": "/ig",
+      "destination": "/beta?utm_source=instagram&utm_medium=bio",
+      "statusCode": 307
+    },
+    {
+      "source": "/instagram",
+      "destination": "/beta?utm_source=instagram&utm_medium=bio",
+      "statusCode": 307
+    },
+    {
+      "source": "/x",
+      "destination": "/beta?utm_source=x&utm_medium=bio",
+      "statusCode": 307
+    },
+    {
+      "source": "/reddit",
+      "destination": "/beta?utm_source=reddit&utm_medium=social",
+      "statusCode": 307
+    },
+    {
+      "source": "/join",
+      "destination": "/beta?utm_source=referral&utm_medium=share",
+      "statusCode": 307
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/(.*)",
