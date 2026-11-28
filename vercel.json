@@ -34,6 +34,11 @@
       "source": "/join",
       "destination": "/beta?utm_source=referral&utm_medium=share",
       "statusCode": 307
+    },
+    {
+      "source": "/about-1",
+      "destination": "/about",
+      "statusCode": 307
     }
   ],
   "rewrites": [
@@ -264,6 +269,10 @@
     {
       "source": "/beta",
       "destination": "/beta.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html"
     },
     {
       "source": "/(.*)",
