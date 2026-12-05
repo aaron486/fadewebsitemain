@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Creator brief — Fade launch</title>
+<meta name="description" content="Private brief for creators and influencers. What Fade is, and what to post for the launch." />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#0C0D10" />
+<meta name="color-scheme" content="dark" />
+<link rel="canonical" href="https://www.fade.bet/launch" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico" />
+<meta property="og:title" content="Creator brief — Fade launch" />
+<meta property="og:description" content="Private brief for creators. What Fade is, and what to post for the launch." />
+<meta property="og:url" content="https://www.fade.bet/launch" />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<style>
+  :root {
+    --canvas: #0C0D10;
+    --card: #1D1F24;
+    --recessed: #14161A;
+    --line: #383C45;
+    --ink: #F5F6F8;
+    --soft: #AFB3BD;
+    --tail: #2E6AFF;
+    --tail-ink: #87A7FF;
+    --fade: #D7332B;
+    --fade-ink: #FF8279;
+    --on: #FFFFFF;
+    --clip: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px);
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    min-height: 100vh;
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: var(--canvas);
+    color: var(--ink);
+    font-size: 0.95rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  img { max-width: 100%; height: auto; }
+  a { color: inherit; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .wrap { width: min(1080px, 100%); margin: 0 auto; padding: 0 1.25rem; }
+  .top {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: rgba(12, 13, 16, 0.94);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(12px);
+  }
+  .top-in {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 64px;
+    padding-top: env(safe-area-inset-top);
+  }
+  .brand { display: flex; align-items: center; text-decoration: none; }
+  .brand img { display: block; height: 22px; width: auto; }
+  .tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--soft);
+    text-align: right;
+  }
+  main { padding: 2.25rem 0 4.5rem; }
+  .hero-grid { display: grid; gap: 2.25rem; align-items: center; }
+  .kicker {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--tail-ink);
+    margin-bottom: 0.85rem;
+  }
+  h1, h2, h3, .hook {
+    font-family: Anton, "Arial Narrow", Impact, sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.015em;
+    color: var(--ink);
+    line-height: 0.95;
+  }
+  h1 { font-size: clamp(2.5rem, 8vw, 4.4rem); max-width: 12em; margin-bottom: 1.1rem; }
+  .lede { color: var(--ink); max-width: 40rem; margin-bottom: 0.85rem; }
+  .lede strong { font-weight: 600; }
+  .soft { color: var(--soft); }
+  .facts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.65rem;
+    margin-top: 1.35rem;
+    list-style: none;
+  }
+  .facts li {
+    border: 1px solid var(--line);
+    background: var(--card);
+    border-radius: 6px;
+    padding: 0.7rem 0.75rem 0.65rem;
+  }
+  .facts span {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--soft);
+    margin-bottom: 0.2rem;
+  }
+  .facts strong { font-weight: 600; font-size: 0.82rem; }
+  .hero-grid > *, .angles > *, .points > *, .rules > *, .assets > *, .disclose > * { min-width: 0; }
+  .page-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 1.5rem;
+  }
+  .page-nav a {
+    flex: 0 0 auto;
+    text-decoration: none;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 0.45rem 0.7rem;
+    color: var(--soft);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+  .page-nav a:hover { color: var(--ink); border-color: var(--soft); }
+  .phones { display: grid; grid-template-columns: 1fr 0.86fr; gap: 0.7rem; align-items: start; }
+  .phone { margin: 0; }
+  .phone:last-child { margin-top: 1.75rem; }
+  .wrapped-shots {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 1rem;
+    margin-top: 1.15rem;
+  }
+  .wrapped-shots .phone { width: min(220px, 100%); margin: 0; }
+  .wrapped-shots .phone:last-child { margin-top: 0; }
+  .bezel {
+    background: linear-gradient(165deg, #2A2D34 0%, #14161A 42%, #1D1F24 100%);
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    padding: 12px 8px 10px;
+    box-shadow: 0 22px 40px rgba(0, 0, 0, 0.35);
+  }
+  .ear {
+    display: block;
+    width: 64px;
+    height: 7px;
+    margin: 0 auto 8px;
+    border-radius: 6px;
+    background: #0C0D10;
+    border: 1px solid var(--line);
+  }
+  .screen { background: #fff; border-radius: 16px; overflow: hidden; line-height: 0; }
+  .screen img { display: block; width: 100%; height: auto; }
+  .bezel::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 4px;
+    margin: 8px auto 0;
+    border-radius: 4px;
+    background: #383C45;
+  }
+  figcaption {
+    margin-top: 0.65rem;
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--soft);
+  }
+  .hero-logo { width: min(420px, 100%); height: auto; display: block; margin-bottom: 1.15rem; }
+  #what { scroll-margin-top: 84px; }
+  .section { margin-top: 4.25rem; scroll-margin-top: 84px; }
+  h2 { font-size: clamp(2rem, 5vw, 3rem); margin: 0.3rem 0 0.85rem; }
+  .intro { max-width: 40rem; color: var(--soft); margin-bottom: 1.25rem; }
+  .ticket {
+    background: var(--line);
+    padding: 1px;
+    clip-path: var(--clip);
+    height: 100%;
+  }
+  .ticket-in { background: var(--card); height: 100%; padding: 1.2rem 1.2rem 1.3rem; }
+  .angles, .points, .rules, .assets, .disclose { display: grid; gap: 0.85rem; }
+  .angle-top, .row-between { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+  .num {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--soft);
+  }
+  .badge, .btn, .copy {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+  .badge {
+    font-size: 0.75rem;
+    min-height: 28px;
+    padding: 0.2rem 0.55rem;
+  }
+  .badge { background: rgba(46, 106, 255, 0.2); border-color: var(--tail); color: var(--tail-ink); }
+  .badge.fade { background: rgba(215, 51, 43, 0.2); border-color: var(--fade); color: var(--fade-ink); }
+  .angle h3 { font-size: clamp(1.7rem, 3vw, 2.15rem); margin: 0.9rem 0 0.2rem; }
+  .field { margin-top: 1.05rem; padding-top: 1.05rem; border-top: 1px solid var(--line); }
+  .label {
+    display: block;
+    margin-bottom: 0.45rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--soft);
+  }
+  .hook { font-size: clamp(1.35rem, 2.4vw, 1.7rem); line-height: 1.12; }
+  .beats, .plain { list-style: none; display: grid; gap: 0.7rem; }
+  .beats li, .plain li { display: flex; gap: 0.65rem; align-items: flex-start; color: var(--soft); font-size: 0.86rem; }
+  .beats li strong, .plain li strong { color: var(--ink); font-weight: 600; }
+  .plain a { color: var(--ink); text-underline-offset: 0.18em; }
+  .n {
+    flex: 0 0 auto;
+    width: 1.35rem;
+    height: 1.35rem;
+    margin-top: 0.12rem;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--tail-ink);
+  }
+  .mark {
+    flex: 0 0 auto;
+    width: 0.55rem;
+    height: 0.55rem;
+    margin-top: 0.45rem;
+  }
+  .do .mark { background: var(--tail); }
+  .dont .mark { background: var(--fade); }
+  .angle-cta { color: var(--ink); font-weight: 600; font-size: 0.9rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.85rem; }
+  .btn {
+    min-height: 44px;
+    padding: 0.65rem 1rem;
+    background: var(--tail);
+    border-color: var(--tail);
+    color: var(--on);
+    font-size: 0.75rem;
+  }
+  .btn:hover { filter: brightness(1.08); }
+  .btn-ghost { background: rgba(46, 106, 255, 0.2); color: var(--ink); }
+  .copy {
+    min-height: 36px;
+    padding: 0.35rem 0.7rem;
+    background: transparent;
+    border-color: var(--line);
+    color: var(--soft);
+    font-size: 0.75rem;
+  }
+  .copy:hover { color: var(--ink); border-color: var(--soft); }
+  .point h3 { font-size: 1.55rem; margin-bottom: 0.55rem; }
+  .point p { color: var(--soft); font-size: 0.86rem; }
+  .tail-word { color: var(--tail-ink); }
+  .fade-word { color: var(--fade-ink); }
+  .rules h3 { font-size: 1.7rem; margin-bottom: 0.85rem; }
+  .do h3 { color: var(--tail-ink); }
+  .dont h3 { color: var(--fade-ink); }
+  .line-box {
+    margin-top: 0.85rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.9rem 1rem;
+    background: var(--canvas);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+  .line-box p { color: var(--ink); font-weight: 600; font-size: 0.82rem; }
+  .link-table { border: 1px solid var(--line); background: var(--card); }
+  .link-row {
+    display: grid;
+    grid-template-columns: 7.2rem minmax(0, 1fr);
+    gap: 0.75rem;
+    align-items: center;
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .link-row:last-child { border-bottom: 0; }
+  .link-row span {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--soft);
+  }
+  .link-row a { color: var(--ink); font-weight: 600; text-underline-offset: 0.18em; overflow-wrap: anywhere; }
+  .link-row a:hover { color: var(--tail-ink); }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.1rem 0 1.15rem; }
+  .note { margin-top: 0.85rem; color: var(--soft); font-size: 0.82rem; max-width: 42rem; }
+  .asset { display: flex; flex-direction: column; min-height: 100%; height: 100%; padding: 0.8rem; text-decoration: none; color: inherit; background: var(--card); }
+  .asset:focus-visible { outline-offset: -4px; }
+  .asset-preview {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 16 / 10;
+    background: var(--canvas);
+    border: 1px solid var(--line);
+    margin-bottom: 0.75rem;
+    overflow: hidden;
+  }
+  .asset-preview.light { background: #F5F6F8; }
+  .asset-preview img { width: 78%; height: 70%; object-fit: contain; }
+  .asset-preview.shot img { width: auto; height: 92%; }
+  .asset-preview.end img { width: auto; height: 92%; }
+  .asset-name { font-weight: 600; font-size: 0.86rem; }
+  .asset-file { color: var(--soft); font-size: 0.72rem; margin-top: 0.15rem; overflow-wrap: anywhere; }
+  .asset-dl {
+    margin-top: 0.55rem;
+    color: var(--tail-ink);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+  .footer {
+    border-top: 1px solid var(--line);
+    padding: 1.4rem 0 calc(1.6rem + env(safe-area-inset-bottom));
+    color: var(--soft);
+    font-size: 0.75rem;
+  }
+  .footer a { color: var(--ink); text-underline-offset: 0.18em; }
+  .footer p + p { margin-top: 0.4rem; }
+  .age-line { color: var(--ink); font-weight: 600; }
+  .counsel { margin: -0.2rem 0 1rem; font-size: 0.75rem; color: var(--soft); }
+  .legal { margin-top: 0.75rem; color: var(--ink); font-weight: 600; font-size: 0.92rem; line-height: 1.55; }
+  .fine { margin-top: 0.65rem; color: var(--soft); font-size: 0.82rem; }
+  @media (min-width: 560px) {
+    .wrapped-shots { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .wrapped-shots .phone { width: 100%; }
+  }
+  @media (min-width: 720px) {
+    .facts { grid-template-columns: repeat(4, 1fr); }
+    .points { grid-template-columns: 1fr; }
+  }
+  @media (min-width: 800px) {
+    .rules { grid-template-columns: 1fr 1fr; align-items: stretch; }
+    .assets { grid-template-columns: 1fr 1fr; }
+  }
+  @media (min-width: 900px) {
+    .points { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (min-width: 960px) {
+    .brand img { height: 26px; }
+    .hero-grid { grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr); gap: 3rem; }
+    .angles { grid-template-columns: 1fr 1fr; align-items: stretch; }
+    .assets { grid-template-columns: 1fr 1fr 1fr; }
+    h1 { font-size: 4.5rem; }
+  }
+  @media (max-width: 420px) {
+    .phones { grid-template-columns: 1fr; justify-items: center; }
+    .phone { width: min(280px, 100%); }
+    .phone:last-child { margin-top: 0; }
+    .tag { display: none; }
+    .link-row { grid-template-columns: 1fr; gap: 0.15rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+<!-- Private creator brief. noindex. Do not add /launch to nav or any sitemap. -->
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="Fade home">
+      <img src="/assets/launch/fade-logo-white-wide.png" alt="" width="2400" height="634" />
+    </a>
+    <p class="tag">Private brief · not on the site nav</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero-grid" id="what">
+      <div>
+        <p class="kicker">For creators and influencers</p>
+        <img class="hero-logo" src="/assets/launch/fade-logo-white-wide.png" alt="Fade" width="2400" height="634" />
+        <h1>Creator brief:<br />Fade launch</h1>
+        <p class="lede">Fade is a social sports-bet tracking app from Fade Inc. <strong>It is not a sportsbook.</strong></p>
+        <p class="lede">Your group chat, the biggest names in sports, the sharpest cappers — every bet they place, the moment they place it, all in one app. You track your bets, see what friends, celebrities, and cappers are on, then Tail (copy) or Fade (bet against) them.</p>
+        <ul class="facts">
+          <li><span>When</span><strong>Around Dec 11, 2026</strong></li>
+          <li><span>Where</span><strong>United States only</strong></li>
+          <li><span>Age</span><strong>21+</strong></li>
+          <li><span>Type</span><strong>Tracker, not a book</strong></li>
+        </ul>
+        <nav class="page-nav" aria-label="On this page">
+          <a href="#what">What Fade is</a>
+          <a href="#angles">Angles</a>
+          <a href="#points">Talking points</a>
+          <a href="#rules">Rules</a>
+          <a href="#disclosures">Disclosures</a>
+          <a href="#links">Links</a>
+          <a href="#assets">Assets</a>
+        </nav>
+      </div>
+      <div class="phones" aria-label="App screenshots">
+        <figure class="phone">
+          <div class="bezel">
+            <span class="ear" aria-hidden="true"></span>
+            <div class="screen">
+              <img src="/assets/launch/app-screenshot.jpg" width="1320" height="1864" alt="Fade bet card for a college football game, Alabama at Auburn, with Tail and Fade actions." />
+            </div>
+          </div>
+          <figcaption>In-app bet card</figcaption>
+        </figure>
+        <figure class="phone">
+          <div class="bezel">
+            <span class="ear" aria-hidden="true"></span>
+            <div class="screen">
+              <img src="/assets/launch/card-crop.jpg" width="1248" height="1832" alt="A tighter crop of a Fade bet card, Alabama at Auburn, with Tail and Fade actions." />
+            </div>
+          </div>
+          <figcaption>Tighter crop</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="angles">
+      <p class="kicker">Pick one</p>
+      <h2>Pick your angle</h2>
+      <p class="intro">Two options. Film one of them. Say the hook as written.</p>
+      <div class="angles">
+        <article class="ticket angle">
+          <div class="ticket-in">
+            <div class="angle-top">
+              <span class="num">01</span>
+              <span class="badge">Wrapped</span>
+            </div>
+            <h3>Wrapped</h3>
+            <p class="soft" style="margin-top:0.45rem;font-size:0.82rem">A recap of someone's betting year or season. Same idea as Spotify Wrapped.</p>
+            <div class="field">
+              <span class="label">Hook</span>
+              <p class="hook" id="hook-wrapped">Did you know the Fade app has Spotify Wrapped, but for your sportsbook picks?</p>
+              <div class="actions">
+                <button type="button" class="copy" data-copy="Did you know the Fade app has Spotify Wrapped, but for your sportsbook picks?" aria-live="polite">Copy hook</button>
+              </div>
+            </div>
+            <div class="field">
+              <span class="label">What to show</span>
+              <ol class="beats">
+                <li><span class="n">1</span><span>Open on you, saying the hook above, word for word.</span></li>
+                <li><span class="n">2</span><span>Screen-record these exact Wrapped screens, in this order: the intro, the category grid, then the share card. Don't design a fake recap, and don't make up stats.</span></li>
+                <li><span class="n">3</span><span>Show the feed. Friends, big names, and sharp cappers, and the bet the moment they place it.</span></li>
+                <li><span class="n">4</span><span>Show <strong>Tail</strong> and <strong>Fade</strong> on a real card. Tail copies the bet. Fade bets against it.</span></li>
+                <li><span class="n">5</span><span>End on the beta. Say <strong>fade.bet/beta</strong>. Put the required disclosure on screen in the first 3 seconds.</span></li>
+              </ol>
+              <div class="wrapped-shots" id="wrapped-shots">
+                <figure class="phone">
+                  <div class="bezel">
+                    <span class="ear" aria-hidden="true"></span>
+                    <div class="screen">
+                      <img src="/assets/launch/wrapped-intro.jpg" width="1320" height="2611" alt="Fade Wrapped intro screen: Your bets. Unwrapped." />
+                    </div>
+                  </div>
+                  <figcaption>1 · Intro</figcaption>
+                </figure>
+                <figure class="phone">
+                  <div class="bezel">
+                    <span class="ear" aria-hidden="true"></span>
+                    <div class="screen">
+                      <img src="/assets/launch/wrapped-categories.jpg" width="1320" height="2424" alt="Fade Wrapped category cards: biggest win, win streak, worst bad beat, best odds, most-bet team, and top league." />
+                    </div>
+                  </div>
+                  <figcaption>2 · Categories</figcaption>
+                </figure>
+                <figure class="phone">
+                  <div class="bezel">
+                    <span class="ear" aria-hidden="true"></span>
+                    <div class="screen">
+                      <img src="/assets/launch/wrapped-share-card.jpg" width="1320" height="2868" alt="Fade Wrapped share card: Your Wrapped. Ready to share." />
+                    </div>
+                  </div>
+                  <figcaption>3 · Share card</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="field">
+              <span class="label">CTA</span>
+              <p class="angle-cta">Bet together. The beta is at fade.bet/beta.</p>
+              <div class="actions">
+                <button type="button" class="copy" data-copy="Bet together. The beta is at fade.bet/beta." aria-live="polite">Copy CTA</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="ticket angle" id="angle-2">
+          <div class="ticket-in">
+            <div class="angle-top">
+              <span class="num">02</span>
+              <span class="badge fade">The friend</span>
+            </div>
+            <h3>The friend</h3>
+            <p class="soft" style="margin-top:0.45rem;font-size:0.82rem">The friend who's bad at betting. The group chat moves into Fade.</p>
+            <div class="field">
+              <span class="label">Hook</span>
+              <p class="hook" id="angle-2-hook">Everyone has a friend who's really bad at sports betting. Now with the Fade app, you can move your group chat into one place, get notified anytime they make a pick, then Tail it or Fade it.</p>
+              <div class="actions">
+                <button type="button" class="copy" data-copy="Everyone has a friend who's really bad at sports betting. Now with the Fade app, you can move your group chat into one place, get notified anytime they make a pick, then Tail it or Fade it." aria-live="polite">Copy hook</button>
+              </div>
+            </div>
+            <div class="field">
+              <span class="label">What to show</span>
+              <ol class="beats" id="angle-2-show">
+                <li><span class="n">1</span><span>Open on you, saying the hook above, word for word.</span></li>
+                <li><span class="n">2</span><span>Open Fade and show the group chat in one place. Their picks, in the app.</span></li>
+                <li><span class="n">3</span><span>Show the notification when that friend makes a pick. Use a real alert from the app. Don't invent the pick, the odds, or the result.</span></li>
+                <li><span class="n">4</span><span>Tap <strong>Tail</strong> or <strong>Fade</strong> on their bet. Tail copies it. Fade bets against it. You still place the wager at your own sportsbook.</span></li>
+                <li><span class="n">5</span><span>End on the beta. Say <strong>fade.bet/beta</strong>. Put the required disclosures on the post.</span></li>
+              </ol>
+            </div>
+            <div class="field">
+              <span class="label">CTA</span>
+              <p class="angle-cta" id="angle-2-cta">Move the group chat into Fade. The beta is at fade.bet/beta.</p>
+              <div class="actions">
+                <button type="button" class="copy" data-copy="Move the group chat into Fade. The beta is at fade.bet/beta." aria-live="polite">Copy CTA</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="points">
+      <p class="kicker">Say this</p>
+      <h2>Talking points</h2>
+      <p class="intro">Keep the meaning. You can say it in your own words. Don't add a claim that isn't here.</p>
+      <div class="points">
+        <article class="ticket point">
+          <div class="ticket-in">
+            <h3>Bet together.</h3>
+            <p>That's the line. Fade is your group chat, the biggest names in sports, and the sharpest cappers, in one app.</p>
+          </div>
+        </article>
+        <article class="ticket point">
+          <div class="ticket-in">
+            <h3>Live with your group.</h3>
+            <p>See your group chat's bets live. Every bet they place, the moment they place it. Your own bets sit in that same feed.</p>
+          </div>
+        </article>
+        <article class="ticket point">
+          <div class="ticket-in">
+            <h3><span class="tail-word">Tail</span> or <span class="fade-word">Fade</span>.</h3>
+            <p><span class="tail-word">Tail</span> means copy the bet. <span class="fade-word">Fade</span> means bet against it. You still place the wager at your own sportsbook. Fade tracks it. Fade does not book it.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="rules">
+      <p class="kicker">Before you post</p>
+      <h2>Do's and don'ts</h2>
+      <p class="intro">Launch is 21+ and US only. Real opinions, real bets. The required disclosure is not optional.</p>
+      <div class="rules">
+        <article class="ticket do">
+          <div class="ticket-in">
+            <h3>Do</h3>
+            <ul class="plain">
+              <li><span class="mark"></span><span><strong>Real opinions only.</strong> Say what you actually think.</span></li>
+              <li><span class="mark"></span><span>Only show bets and results you actually placed. No edited or faked My Bets screenshots.</span></li>
+              <li><span class="mark"></span><span>The audience must be <strong>mostly 21+</strong>. No college or under-21 themes. Don't put a minor on camera.</span></li>
+              <li><span class="mark"></span><span><strong>United States only.</strong> Don't target states where sports betting is illegal.</span></li>
+              <li><span class="mark"></span><span>Use the <a href="#disclosures">required disclosure</a>, word for word, on screen in the first 3 seconds, and spoken or at the top of the caption. Turn on the platform's paid-partnership toggle too.</span></li>
+              <li><span class="mark"></span><span>Say Fade is a bet-tracking app, not a sportsbook, and it does not take bets.</span></li>
+              <li><span class="mark"></span><span>Use the wordmark file. Don't retype FADE in another font.</span></li>
+            </ul>
+          </div>
+        </article>
+        <article class="ticket dont">
+          <div class="ticket-in">
+            <h3>Don't</h3>
+            <ul class="plain">
+              <li><span class="mark"></span><span>Banned words: <strong>guaranteed, lock, risk-free, free money, easy money, can't lose</strong>. No income or ROI claims.</span></li>
+              <li><span class="mark"></span><span><strong>Never invent odds, lines, scores, results, or records.</strong> If you didn't place it, don't show it.</span></li>
+              <li><span class="mark"></span><span>Don't say Fade books the bet, pays winners, or is a sportsbook.</span></li>
+              <li><span class="mark"></span><span>No third-party sportsbook branding or bet slips in a paid post unless Fade approves.</span></li>
+              <li><span class="mark"></span><span>Don't use #sp, #collab, or #partner. <strong>#ad</strong> or “Paid partnership with Fade” comes first.</span></li>
+              <li><span class="mark"></span><span>Don't use the CFTC name or logo except in the prediction-market line, and only when that line applies. For now, stick to sports picks unless Fade approves otherwise.</span></li>
+              <li><span class="mark"></span><span>Don't boost or Spark Ad a post without checking with Fade first.</span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="disclosures">
+      <p class="kicker">On every post</p>
+      <h2>Required disclosures</h2>
+      <p class="counsel">Draft pending review by outside counsel.</p>
+      <div class="disclose">
+        <article class="ticket">
+          <div class="ticket-in">
+            <span class="num">Required on every post</span>
+            <p class="legal" id="disclaimer-line">#ad – Paid partnership with Fade. 21+ only. Fade is a bet-tracking app, not a sportsbook, and does not take bets. Gambling problem? Call 1-800-GAMBLER.</p>
+            <div class="actions">
+              <button type="button" class="copy" data-copy="#ad – Paid partnership with Fade. 21+ only. Fade is a bet-tracking app, not a sportsbook, and does not take bets. Gambling problem? Call 1-800-GAMBLER." aria-live="polite">Copy line</button>
+            </div>
+            <p class="fine">On-screen text in the first 3 seconds, plus spoken or at the top of the caption. Also turn on the platform toggle: TikTok Content disclosure / Paid partnership, Instagram Paid partnership label, or the X Paid partnership label. Use both the on-screen line and the toggle. #ad or “Paid partnership with Fade” must come first. #sp, #collab, and #partner are not acceptable.</p>
+          </div>
+        </article>
+        <article class="ticket">
+          <div class="ticket-in">
+            <span class="num">Prediction markets only</span>
+            <p class="fine" style="margin-top:0.75rem">Only when a post shows or mentions a prediction-market or event-contract pick (Kalshi, Polymarket, Robinhood event contracts, and the like). On screen, plus the caption. For now, stick to sports picks unless Fade approves otherwise. Never use the CFTC name or logo any other way.</p>
+            <p class="legal" id="cftc-disclosure">Fade does not offer, sell or execute event contracts and is not registered with or endorsed by the CFTC. Picks shown are not financial or trading advice. Trading event contracts involves substantial risk of loss.</p>
+            <div class="actions">
+              <button type="button" class="copy" data-copy="Fade does not offer, sell or execute event contracts and is not registered with or endorsed by the CFTC. Picks shown are not financial or trading advice. Trading event contracts involves substantial risk of loss." aria-live="polite">Copy line</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="links">
+      <p class="kicker">Where to send people</p>
+      <h2>Links</h2>
+      <p class="intro">The beta is on iPhone through TestFlight. This is the link. Say it out loud, and put it in the caption.</p>
+      <div class="cta-row">
+        <a class="btn" href="/beta">Join the beta</a>
+        <a class="btn btn-ghost" href="https://x.com/fade__bet" target="_blank" rel="noopener">@fade__bet on X</a>
+      </div>
+      <div class="link-table">
+        <div class="link-row"><span>Beta</span><a href="/beta">fade.bet/beta</a></div>
+        <div class="link-row"><span>TikTok</span><a href="/tiktok">fade.bet/tiktok</a></div>
+        <div class="link-row"><span>Instagram</span><a href="/ig">fade.bet/ig</a></div>
+        <div class="link-row"><span>X posts</span><a href="/x">fade.bet/x</a></div>
+        <div class="link-row"><span>Handle</span><a href="https://x.com/fade__bet" target="_blank" rel="noopener">@fade__bet</a></div>
+      </div>
+      <p class="note">Use fade.bet/beta anywhere. On TikTok, Instagram, or X, you can use the short link for that channel. Those short links open the same beta. Don't send people to a sportsbook to “get Fade.”</p>
+    </section>
+
+    <section class="section" id="assets">
+      <p class="kicker">Files</p>
+      <h2>Asset kit</h2>
+      <p class="intro">Real files only. White wordmark on dark, black wordmark on light. The screenshots are from the app. Don't redraw the logo, and don't fake a screen. The bet cards show sportsbook names that were already on the card. Don't add other sportsbook logos or bet slips in a paid post unless Fade approves.</p>
+      <div class="assets">
+        <div class="ticket"><a class="asset" href="/assets/launch/fade-logo-white-wide.png" download="fade-logo-white-wide.png">
+          <span class="asset-preview"><img src="/assets/launch/fade-logo-white-wide.png" alt="" width="2400" height="634" /></span>
+          <span class="asset-name">White wordmark</span>
+          <span class="asset-file">fade-logo-white-wide.png · dark backgrounds</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/fade-logo-black-wide.png" download="fade-logo-black-wide.png">
+          <span class="asset-preview light"><img src="/assets/launch/fade-logo-black-wide.png" alt="" width="2400" height="634" /></span>
+          <span class="asset-name">Black wordmark</span>
+          <span class="asset-file">fade-logo-black-wide.png · light backgrounds</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/fade-logo-black-square.jpg" download="fade-logo-black-square.jpg">
+          <span class="asset-preview light"><img src="/assets/launch/fade-logo-black-square.jpg" alt="" width="2083" height="2083" /></span>
+          <span class="asset-name">Square lockup</span>
+          <span class="asset-file">fade-logo-black-square.jpg · light backgrounds</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/app-screenshot.jpg" download="app-screenshot.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/app-screenshot.jpg" alt="" width="1320" height="1864" /></span>
+          <span class="asset-name">Bet card</span>
+          <span class="asset-file">app-screenshot.jpg</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/card-crop.jpg" download="card-crop.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/card-crop.jpg" alt="" width="1248" height="1832" /></span>
+          <span class="asset-name">Bet card, tighter crop</span>
+          <span class="asset-file">card-crop.jpg</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/wrapped-intro.jpg" download="wrapped-intro.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/wrapped-intro.jpg" alt="" width="1320" height="2611" /></span>
+          <span class="asset-name">Wrapped intro</span>
+          <span class="asset-file">wrapped-intro.jpg · screen 1 of 3</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/wrapped-categories.jpg" download="wrapped-categories.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/wrapped-categories.jpg" alt="" width="1320" height="2424" /></span>
+          <span class="asset-name">Wrapped categories</span>
+          <span class="asset-file">wrapped-categories.jpg · screen 2 of 3</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/wrapped-share-card.jpg" download="wrapped-share-card.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/wrapped-share-card.jpg" alt="" width="1320" height="2868" /></span>
+          <span class="asset-name">Wrapped share card</span>
+          <span class="asset-file">wrapped-share-card.jpg · screen 3 of 3</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/06-cta-beta.jpg" download="06-cta-beta.jpg">
+          <span class="asset-preview end"><img src="/assets/launch/06-cta-beta.jpg" alt="" width="1080" height="1350" /></span>
+          <span class="asset-name">Social end card</span>
+          <span class="asset-file">06-cta-beta.jpg · the 21+ line is on it</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="age-line">21+ | Gambling problem? Call <a href="tel:18004262537">1-800-GAMBLER</a></p>
+    <p>Fade is not a sportsbook and does not accept wagers. Launch content is for the United States, 21+.</p>
+    <p>© 2026 Fade Inc. · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/support">Support</a></p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    document.querySelectorAll("[data-copy]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var text = btn.getAttribute("data-copy") || "";
+        var done = function () {
+          var prev = btn.textContent;
+          btn.textContent = "Copied";
+          setTimeout(function () { btn.textContent = prev; }, 1400);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(function () {});
+        }
+      });
+    });
+  })();
+</script>
+</body>
+</html>
