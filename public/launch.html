@@ -124,7 +124,7 @@
     margin-bottom: 0.2rem;
   }
   .facts strong { font-weight: 600; font-size: 0.82rem; }
-  .hero-grid > *, .angles > *, .points > *, .rules > *, .assets > *, .disclose > *, .gallery > * { min-width: 0; }
+  .hero-grid > *, .angles > *, .points > *, .rules > *, .assets > *, .disclose > *, .gallery > *, .does > * { min-width: 0; }
   .page-nav {
     display: flex;
     flex-wrap: wrap;
@@ -155,6 +155,14 @@
     gap: 0.85rem;
   }
   .gallery .phone { width: 100%; }
+  .does { display: grid; grid-template-columns: 1fr; gap: 0.85rem; }
+  .does-shot { height: 148px; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; margin-bottom: 0.8rem; background: #000; }
+  .does-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+  .does h3 { font-size: 1.35rem; margin-bottom: 0.4rem; }
+  .does p { color: var(--soft); font-size: 0.86rem; }
+  .hook-note { margin: 0 0 1.25rem; padding: 0.95rem 1rem; border: 1px solid var(--tail); border-radius: 6px; background: rgba(46, 106, 255, 0.2); color: var(--ink); font-weight: 600; font-size: 0.95rem; line-height: 1.5; }
+  .alts { list-style: none; display: grid; gap: 0.55rem; }
+  .alts li { color: var(--soft); font-size: 0.86rem; padding-left: 0.75rem; border-left: 2px solid var(--line); }
   .wrapped-shots {
     display: grid;
     grid-template-columns: 1fr;
@@ -382,6 +390,7 @@
   @media (min-width: 720px) {
     .facts { grid-template-columns: repeat(4, 1fr); }
     .points { grid-template-columns: 1fr; }
+    .does { grid-template-columns: 1fr 1fr; }
   }
   @media (min-width: 800px) {
     .rules { grid-template-columns: 1fr 1fr; align-items: stretch; }
@@ -397,6 +406,7 @@
     .angles { grid-template-columns: 1fr 1fr; align-items: stretch; }
     .assets { grid-template-columns: 1fr 1fr 1fr; }
     .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .does { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     h1 { font-size: 4.5rem; }
   }
   @media (max-width: 420px) {
@@ -439,6 +449,7 @@
         </ul>
         <nav class="page-nav" aria-label="On this page">
           <a href="#what">What Fade is</a>
+          <a href="#does">What Fade does</a>
           <a href="#angles">Angles</a>
           <a href="#points">Talking points</a>
           <a href="#rules">Rules</a>
@@ -470,10 +481,26 @@
       </div>
     </section>
 
+    <section class="section" id="does">
+      <p class="kicker">The product</p>
+      <h2>What Fade does</h2>
+      <div class="does">
+        <article class="ticket"><div class="ticket-in"><div class="does-shot"><img src="/assets/launch/screen-02-news.jpg" width="1200" height="2451" alt="Fade news screen." /></div><h3>Research on every game</h3><p>Previews, case studies, and ATS and over/under trends for every matchup.</p></div></article>
+        <article class="ticket"><div class="ticket-in"><h3>Best lines</h3><p>Best lines from every sportsbook: compare odds across books in one place.</p></div></article>
+        <article class="ticket"><div class="ticket-in"><div class="does-shot"><img src="/assets/launch/screen-05-team-page.jpg" width="1200" height="2607" alt="Fade team page." /></div><h3>All player and team stats</h3><p>Team pages, ATS records, cover rates, and player prop hit rates.</p></div></article>
+        <article class="ticket"><div class="ticket-in"><div class="does-shot"><img src="/assets/launch/screen-09-tail-fade.jpg" width="1200" height="2607" alt="Fade bet card with Tail and Fade buttons." /></div><h3>Tail or Fade</h3><p>See friends', celebrities' and cappers' bets the moment they place them, and copy or go against them.</p></div></article>
+        <article class="ticket"><div class="ticket-in"><h3>Your group chat</h3><p>Your group chat in one app: get notified when friends make a pick.</p></div></article>
+        <article class="ticket"><div class="ticket-in"><div class="does-shot"><img src="/assets/launch/screen-06-pnl.jpg" width="1200" height="2438" alt="Fade profit chart." /></div><h3>Track every bet</h3><p>P&amp;L, P&amp;L calendar, Fade Score, and rankings.</p></div></article>
+        <article class="ticket"><div class="ticket-in"><div class="does-shot"><img src="/assets/launch/screen-08-wrapped-share.jpg" width="1200" height="2607" alt="Fade Wrapped share card." /></div><h3>Fade Wrapped</h3><p>Your betting year, ready to share.</p></div></article>
+        <article class="ticket"><div class="ticket-in"><div class="does-shot"><img src="/assets/launch/screen-10-fadeiq.jpg" width="1200" height="2607" alt="FadeIQ chat." /></div><h3>FadeIQ</h3><p>An AI betting analyst that breaks down your bets.</p></div></article>
+      </div>
+    </section>
+
     <section class="section" id="angles">
       <p class="kicker">Pick one</p>
       <h2>Pick your angle</h2>
-      <p class="intro">Two options. Film one of them. Say the hook as written.</p>
+      <p class="intro">Two options. Film one of them. Start from a hook and say it your way.</p>
+      <p class="hook-note">Don't read these word for word. Use them as a starting point and say it the way you'd actually say it.</p>
       <div class="angles">
         <article class="ticket angle">
           <div class="ticket-in">
@@ -491,9 +518,19 @@
               </div>
             </div>
             <div class="field">
+              <span class="label">Alternate hooks</span>
+              <ul class="alts">
+                <li>Spotify Wrapped, but it's every bet I made this year. I was not ready for this.</li>
+                <li>Fade just told me my most-bet team and honestly it explains a lot.</li>
+                <li>POV: your sportsbook picks finally get the Wrapped treatment.</li>
+                <li>I just found out my longest losing streak. Thanks, Fade.</li>
+                <li>Your bets, unwrapped. Here's mine. Show me yours.</li>
+              </ul>
+            </div>
+            <div class="field">
               <span class="label">What to show</span>
               <ol class="beats">
-                <li><span class="n">1</span><span>Open on you, saying the hook above, word for word.</span></li>
+                <li><span class="n">1</span><span>Open on you, with the hook in your own words.</span></li>
                 <li><span class="n">2</span><span>Screen-record these exact Wrapped screens, in this order: the intro, the category grid, your top teams, then the share card. Don't design a fake recap, and don't make up stats.</span></li>
                 <li><span class="n">3</span><span>Show the feed. Friends, big names, and sharp cappers, and the bet the moment they place it.</span></li>
                 <li><span class="n">4</span><span>Show <strong>Tail</strong> and <strong>Fade</strong> on a real card. Tail copies the bet. Fade bets against it.</span></li>
@@ -591,9 +628,19 @@
               </div>
             </div>
             <div class="field">
+              <span class="label">Alternate hooks</span>
+              <ul class="alts">
+                <li>Tag the friend in your group chat whose picks you always fade.</li>
+                <li>Every group chat has that one guy. Now my phone tells me the second he makes a pick.</li>
+                <li>My buddy hasn't hit a parlay all month, so now I just Fade him with one tap.</li>
+                <li>Stop screenshotting bet slips into the group chat. There's an app for that now.</li>
+                <li>When your friend's pick hits your phone before it hits the group chat.</li>
+              </ul>
+            </div>
+            <div class="field">
               <span class="label">What to show</span>
               <ol class="beats" id="angle-2-show">
-                <li><span class="n">1</span><span>Open on you, saying the hook above, word for word.</span></li>
+                <li><span class="n">1</span><span>Open on you, with the hook in your own words.</span></li>
                 <li><span class="n">2</span><span>Open Fade and show the group chat in one place. Their picks, in the app.</span></li>
                 <li><span class="n">3</span><span>Show the notification when that friend makes a pick. Use a real alert from the app. Don't invent the pick, the odds, or the result.</span></li>
                 <li><span class="n">4</span><span>Tap <strong>Tail</strong> or <strong>Fade</strong> on their bet. Tail copies it. Fade bets against it. You still place the wager at your own sportsbook.</span></li>
@@ -646,6 +693,13 @@
             <p><span class="tail-word">Tail</span> means copy the bet. <span class="fade-word">Fade</span> means bet against it. You still place the wager at your own sportsbook. Fade tracks it. Fade does not book it.</p>
           </div>
         </article>
+        <article class="ticket point"><div class="ticket-in"><h3>Research on every game.</h3><p>Previews, case studies, and ATS and over/under trends for every matchup.</p></div></article>
+        <article class="ticket point"><div class="ticket-in"><h3>Best lines.</h3><p>Compare odds across books in one place.</p></div></article>
+        <article class="ticket point"><div class="ticket-in"><h3>Player and team stats.</h3><p>Team pages, ATS records, cover rates, and player prop hit rates.</p></div></article>
+        <article class="ticket point"><div class="ticket-in"><h3>Your group chat.</h3><p>Get notified when friends make a pick.</p></div></article>
+        <article class="ticket point"><div class="ticket-in"><h3>Track every bet.</h3><p>P&amp;L, P&amp;L calendar, Fade Score, and rankings.</p></div></article>
+        <article class="ticket point"><div class="ticket-in"><h3>Fade Wrapped.</h3><p>Your betting year, ready to share.</p></div></article>
+        <article class="ticket point"><div class="ticket-in"><h3>FadeIQ.</h3><p>An AI betting analyst that breaks down your bets.</p></div></article>
       </div>
     </section>
 
