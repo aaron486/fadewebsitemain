@@ -147,6 +147,15 @@
   .phones { display: grid; grid-template-columns: 1fr 0.86fr; gap: 0.7rem; align-items: start; }
   .phone { margin: 0; }
   .phone:last-child { margin-top: 1.75rem; }
+  .wrapped-shots {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 1rem;
+    margin-top: 1.15rem;
+  }
+  .wrapped-shots .phone { width: min(220px, 100%); margin: 0; }
+  .wrapped-shots .phone:last-child { margin-top: 0; }
   .bezel {
     background: linear-gradient(165deg, #2A2D34 0%, #14161A 42%, #1D1F24 100%);
     border: 1px solid var(--line);
@@ -357,6 +366,10 @@
   .counsel { margin: -0.2rem 0 1rem; font-size: 0.75rem; color: var(--soft); }
   .legal { margin-top: 0.75rem; color: var(--ink); font-weight: 600; font-size: 0.92rem; line-height: 1.55; }
   .fine { margin-top: 0.65rem; color: var(--soft); font-size: 0.82rem; }
+  @media (min-width: 560px) {
+    .wrapped-shots { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .wrapped-shots .phone { width: 100%; }
+  }
   @media (min-width: 720px) {
     .facts { grid-template-columns: repeat(4, 1fr); }
     .points { grid-template-columns: 1fr; }
@@ -469,11 +482,40 @@
               <span class="label">What to show</span>
               <ol class="beats">
                 <li><span class="n">1</span><span>Open on you, saying the hook above, word for word.</span></li>
-                <li><span class="n">2</span><span>Show <strong>Wrapped</strong> in the app: the real recap of a betting year or season. Screen-record it. Don't design a fake recap, and don't make up stats.</span></li>
+                <li><span class="n">2</span><span>Screen-record these exact Wrapped screens, in this order: the intro, the category grid, then the share card. Don't design a fake recap, and don't make up stats.</span></li>
                 <li><span class="n">3</span><span>Show the feed. Friends, big names, and sharp cappers, and the bet the moment they place it.</span></li>
                 <li><span class="n">4</span><span>Show <strong>Tail</strong> and <strong>Fade</strong> on a real card. Tail copies the bet. Fade bets against it.</span></li>
                 <li><span class="n">5</span><span>End on the beta. Say <strong>fade.bet/beta</strong>. Put the required disclosure on screen in the first 3 seconds.</span></li>
               </ol>
+              <div class="wrapped-shots" id="wrapped-shots">
+                <figure class="phone">
+                  <div class="bezel">
+                    <span class="ear" aria-hidden="true"></span>
+                    <div class="screen">
+                      <img src="/assets/launch/wrapped-intro.jpg" width="1320" height="2611" alt="Fade Wrapped intro screen: Your bets. Unwrapped." />
+                    </div>
+                  </div>
+                  <figcaption>1 · Intro</figcaption>
+                </figure>
+                <figure class="phone">
+                  <div class="bezel">
+                    <span class="ear" aria-hidden="true"></span>
+                    <div class="screen">
+                      <img src="/assets/launch/wrapped-categories.jpg" width="1320" height="2424" alt="Fade Wrapped category cards: biggest win, win streak, worst bad beat, best odds, most-bet team, and top league." />
+                    </div>
+                  </div>
+                  <figcaption>2 · Categories</figcaption>
+                </figure>
+                <figure class="phone">
+                  <div class="bezel">
+                    <span class="ear" aria-hidden="true"></span>
+                    <div class="screen">
+                      <img src="/assets/launch/wrapped-share-card.jpg" width="1320" height="2868" alt="Fade Wrapped share card: Your Wrapped. Ready to share." />
+                    </div>
+                  </div>
+                  <figcaption>3 · Share card</figcaption>
+                </figure>
+              </div>
             </div>
             <div class="field">
               <span class="label">CTA</span>
@@ -663,6 +705,24 @@
           <span class="asset-preview shot"><img src="/assets/launch/card-crop.jpg" alt="" width="1248" height="1832" /></span>
           <span class="asset-name">Bet card, tighter crop</span>
           <span class="asset-file">card-crop.jpg</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/wrapped-intro.jpg" download="wrapped-intro.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/wrapped-intro.jpg" alt="" width="1320" height="2611" /></span>
+          <span class="asset-name">Wrapped intro</span>
+          <span class="asset-file">wrapped-intro.jpg · screen 1 of 3</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/wrapped-categories.jpg" download="wrapped-categories.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/wrapped-categories.jpg" alt="" width="1320" height="2424" /></span>
+          <span class="asset-name">Wrapped categories</span>
+          <span class="asset-file">wrapped-categories.jpg · screen 2 of 3</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/wrapped-share-card.jpg" download="wrapped-share-card.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/wrapped-share-card.jpg" alt="" width="1320" height="2868" /></span>
+          <span class="asset-name">Wrapped share card</span>
+          <span class="asset-file">wrapped-share-card.jpg · screen 3 of 3</span>
           <span class="asset-dl">Download</span>
         </a></div>
         <div class="ticket"><a class="asset" href="/assets/launch/06-cta-beta.jpg" download="06-cta-beta.jpg">
