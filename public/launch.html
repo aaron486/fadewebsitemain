@@ -124,7 +124,7 @@
     margin-bottom: 0.2rem;
   }
   .facts strong { font-weight: 600; font-size: 0.82rem; }
-  .hero-grid > *, .angles > *, .points > *, .rules > *, .assets > *, .disclose > *, .gallery > *, .does > * { min-width: 0; }
+  .hero-grid > *, .angles > *, .points > *, .rules > *, .assets > *, .disclose > *, .gallery > * { min-width: 0; }
   .page-nav {
     display: flex;
     flex-wrap: wrap;
@@ -155,11 +155,7 @@
     gap: 0.85rem;
   }
   .gallery .phone { width: 100%; }
-  .does { display: grid; grid-template-columns: 1fr; gap: 0.85rem; }
-  .does-shot { height: 148px; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; margin-bottom: 0.8rem; background: #000; }
-  .does-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
-  .does h3 { font-size: 1.35rem; margin-bottom: 0.4rem; }
-  .does p { color: var(--soft); font-size: 0.86rem; }
+  .point-line { color: var(--ink); font-weight: 600; font-size: 0.95rem; }
   .hook-note { margin: 0 0 1.25rem; padding: 0.95rem 1rem; border: 1px solid var(--tail); border-radius: 6px; background: rgba(46, 106, 255, 0.2); color: var(--ink); font-weight: 600; font-size: 0.95rem; line-height: 1.5; }
   .store-badge { display: inline-flex; align-items: center; gap: 0.65rem; margin-top: 1.15rem; padding: 0.4rem 0.95rem 0.45rem 0.7rem; min-height: 48px; background: #000; color: #fff; border: 1px solid #fff; border-radius: 6px; text-decoration: none; }
   .store-badge svg { display: block; flex: 0 0 auto; }
@@ -402,7 +398,6 @@
   @media (min-width: 720px) {
     .facts { grid-template-columns: repeat(4, 1fr); }
     .points { grid-template-columns: 1fr; }
-    .does { grid-template-columns: 1fr 1fr; }
   }
   @media (min-width: 800px) {
     .rules { grid-template-columns: 1fr 1fr; align-items: stretch; }
@@ -410,7 +405,7 @@
     .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
   @media (min-width: 900px) {
-    .points { grid-template-columns: repeat(3, 1fr); }
+    .points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (min-width: 960px) {
     .brand img { height: 26px; }
@@ -418,7 +413,6 @@
     .angles { grid-template-columns: 1fr 1fr; align-items: stretch; }
     .assets { grid-template-columns: 1fr 1fr 1fr; }
     .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    .does { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     h1 { font-size: 4.5rem; }
   }
   @media (max-width: 420px) {
@@ -466,12 +460,12 @@
         <nav class="page-nav" aria-label="On this page">
           <a href="#setup">Get set up</a>
           <a href="#what">What Fade is</a>
-          <a href="#does">What Fade does</a>
           <a href="#angles">Angles</a>
           <a href="#points">Talking points</a>
           <a href="#rules">Rules</a>
           <a href="#disclosures">Disclosures</a>
           <a href="#links">Links</a>
+          <a href="#submit">Submit</a>
           <a href="#screens">Screens</a>
           <a href="#assets">Assets</a>
         </nav>
@@ -524,21 +518,6 @@
           <div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-08-wrapped-share.jpg" width="1200" height="2607" alt="Fade Wrapped share card." /></div></div>
           <figcaption>Wrapped</figcaption>
         </figure>
-      </div>
-    </section>
-
-    <section class="section" id="does">
-      <p class="kicker">The product</p>
-      <h2>What Fade does</h2>
-      <div class="does">
-        <article class="ticket"><div class="ticket-in"><div class="does-shot"><img src="/assets/launch/screen-02-news.jpg" width="1200" height="2451" alt="Fade news screen." /></div><h3>Research on every game</h3><p>Previews, case studies, and ATS and over/under trends for every matchup.</p></div></article>
-        <article class="ticket"><div class="ticket-in"><h3>Best lines</h3><p>Best lines from every sportsbook: compare odds across books in one place.</p></div></article>
-        <article class="ticket"><div class="ticket-in"><div class="does-shot"><img src="/assets/launch/screen-05-team-page.jpg" width="1200" height="2607" alt="Fade team page." /></div><h3>All player and team stats</h3><p>Team pages, ATS records, cover rates, and player prop hit rates.</p></div></article>
-        <article class="ticket"><div class="ticket-in"><div class="does-shot"><img src="/assets/launch/screen-09-tail-fade.jpg" width="1200" height="2607" alt="Fade bet card with Tail and Fade buttons." /></div><h3>Tail or Fade</h3><p>See friends', celebrities' and cappers' bets the moment they place them, and copy or go against them.</p></div></article>
-        <article class="ticket"><div class="ticket-in"><h3>Your group chat</h3><p>Your group chat in one app: get notified when friends make a pick.</p></div></article>
-        <article class="ticket"><div class="ticket-in"><div class="does-shot"><img src="/assets/launch/screen-06-pnl.jpg" width="1200" height="2438" alt="Fade profit chart." /></div><h3>Track every bet</h3><p>P&amp;L, P&amp;L calendar, Fade Score, and rankings.</p></div></article>
-        <article class="ticket"><div class="ticket-in"><div class="does-shot"><img src="/assets/launch/screen-08-wrapped-share.jpg" width="1200" height="2607" alt="Fade Wrapped share card." /></div><h3>Fade Wrapped</h3><p>Your betting year, ready to share.</p></div></article>
-        <article class="ticket"><div class="ticket-in"><div class="does-shot"><img src="/assets/launch/screen-10-fadeiq.jpg" width="1200" height="2607" alt="FadeIQ chat." /></div><h3>FadeIQ</h3><p>An AI betting analyst that breaks down your bets.</p></div></article>
       </div>
     </section>
 
@@ -721,31 +700,10 @@
       <h2>Talking points</h2>
       <p class="intro">Keep the meaning. You can say it in your own words. Don't add a claim that isn't here.</p>
       <div class="points">
-        <article class="ticket point">
-          <div class="ticket-in">
-            <h3>Bet together.</h3>
-            <p>That's the line. Fade is your group chat, the biggest names in sports, and the sharpest cappers, in one app.</p>
-          </div>
-        </article>
-        <article class="ticket point">
-          <div class="ticket-in">
-            <h3>Live with your group.</h3>
-            <p>See your group chat's bets live. Every bet they place, the moment they place it. Your own bets sit in that same feed.</p>
-          </div>
-        </article>
-        <article class="ticket point">
-          <div class="ticket-in">
-            <h3><span class="tail-word">Tail</span> or <span class="fade-word">Fade</span>.</h3>
-            <p><span class="tail-word">Tail</span> means copy the bet. <span class="fade-word">Fade</span> means bet against it. You still place the wager at your own sportsbook. Fade tracks it. Fade does not book it.</p>
-          </div>
-        </article>
-        <article class="ticket point"><div class="ticket-in"><h3>Research on every game.</h3><p>Previews, case studies, and ATS and over/under trends for every matchup.</p></div></article>
-        <article class="ticket point"><div class="ticket-in"><h3>Best lines.</h3><p>Compare odds across books in one place.</p></div></article>
-        <article class="ticket point"><div class="ticket-in"><h3>Player and team stats.</h3><p>Team pages, ATS records, cover rates, and player prop hit rates.</p></div></article>
-        <article class="ticket point"><div class="ticket-in"><h3>Your group chat.</h3><p>Get notified when friends make a pick.</p></div></article>
-        <article class="ticket point"><div class="ticket-in"><h3>Track every bet.</h3><p>P&amp;L, P&amp;L calendar, Fade Score, and rankings.</p></div></article>
-        <article class="ticket point"><div class="ticket-in"><h3>Fade Wrapped.</h3><p>Your betting year, ready to share.</p></div></article>
-        <article class="ticket point"><div class="ticket-in"><h3>FadeIQ.</h3><p>An AI betting analyst that breaks down your bets.</p></div></article>
+        <article class="ticket point"><div class="ticket-in"><p class="point-line">Fade is the number one way to see what your group chat's betting on.</p></div></article>
+        <article class="ticket point"><div class="ticket-in"><p class="point-line">Fade finally made sports betting social.</p></div></article>
+        <article class="ticket point"><div class="ticket-in"><p class="point-line">No more copying plays pick by pick. Just hit Tail or Fade and go right to your sportsbook.</p></div></article>
+        <article class="ticket point"><div class="ticket-in"><p class="point-line">The first app to connect everything betting in one app.</p></div></article>
       </div>
     </section>
 
@@ -824,6 +782,7 @@
         </a>
         <a class="btn btn-ghost" href="/beta">Beta backup</a>
         <a class="btn btn-ghost" href="https://x.com/fade__bet" target="_blank" rel="noopener">@fade__bet on X</a>
+        <a class="btn" href="https://forms.gle/AvigYYfe9BKVSZeG6" target="_blank" rel="noopener">Submit your content</a>
       </div>
       <div class="link-table">
         <div class="link-row"><span>App Store</span><a href="https://apps.apple.com/us/app/fade-bet/id6756923217" target="_blank" rel="noopener">apps.apple.com/us/app/fade-bet/id6756923217</a></div>
@@ -832,11 +791,19 @@
         <div class="link-row"><span>Instagram</span><a href="/ig">fade.bet/ig</a></div>
         <div class="link-row"><span>X posts</span><a href="/x">fade.bet/x</a></div>
         <div class="link-row"><span>Handle</span><a href="https://x.com/fade__bet" target="_blank" rel="noopener">@fade__bet</a></div>
+        <div class="link-row"><span>Submit</span><a href="https://forms.gle/AvigYYfe9BKVSZeG6" target="_blank" rel="noopener">forms.gle/AvigYYfe9BKVSZeG6</a></div>
       </div>
       <div class="actions">
         <button type="button" class="copy" data-copy="https://apps.apple.com/us/app/fade-bet/id6756923217" aria-live="polite">Copy App Store link</button>
       </div>
       <p class="note">Put the App Store link in the caption. On TikTok, Instagram, or X, the short link for that channel still opens the beta. Don't send people to a sportsbook to “get Fade.”</p>
+    </section>
+
+    <section class="section" id="submit">
+      <p class="kicker">Step 7 · Submit</p>
+      <h2>Submit your content</h2>
+      <p class="intro">Submit your content through this form once it's ready.</p>
+      <a class="btn" href="https://forms.gle/AvigYYfe9BKVSZeG6" target="_blank" rel="noopener">Submit your content</a>
     </section>
 
     <section class="section" id="screens">
