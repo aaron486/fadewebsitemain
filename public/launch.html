@@ -124,7 +124,7 @@
     margin-bottom: 0.2rem;
   }
   .facts strong { font-weight: 600; font-size: 0.82rem; }
-  .hero-grid > *, .angles > *, .points > *, .rules > *, .assets > *, .disclose > * { min-width: 0; }
+  .hero-grid > *, .angles > *, .points > *, .rules > *, .assets > *, .disclose > *, .gallery > * { min-width: 0; }
   .page-nav {
     display: flex;
     flex-wrap: wrap;
@@ -146,7 +146,15 @@
   .page-nav a:hover { color: var(--ink); border-color: var(--soft); }
   .phones { display: grid; grid-template-columns: 1fr 0.86fr; gap: 0.7rem; align-items: start; }
   .phone { margin: 0; }
-  .phone:last-child { margin-top: 1.75rem; }
+  .phones > .phone:last-child { margin-top: 1.75rem; }
+  .key-shot { display: flex; justify-content: center; margin-top: 1.15rem; }
+  .key-shot .phone { width: min(220px, 100%); }
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem;
+  }
+  .gallery .phone { width: 100%; }
   .wrapped-shots {
     display: grid;
     grid-template-columns: 1fr;
@@ -378,6 +386,7 @@
   @media (min-width: 800px) {
     .rules { grid-template-columns: 1fr 1fr; align-items: stretch; }
     .assets { grid-template-columns: 1fr 1fr; }
+    .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
   @media (min-width: 900px) {
     .points { grid-template-columns: repeat(3, 1fr); }
@@ -387,6 +396,7 @@
     .hero-grid { grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr); gap: 3rem; }
     .angles { grid-template-columns: 1fr 1fr; align-items: stretch; }
     .assets { grid-template-columns: 1fr 1fr 1fr; }
+    .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     h1 { font-size: 4.5rem; }
   }
   @media (max-width: 420px) {
@@ -434,6 +444,7 @@
           <a href="#rules">Rules</a>
           <a href="#disclosures">Disclosures</a>
           <a href="#links">Links</a>
+          <a href="#screens">Screens</a>
           <a href="#assets">Assets</a>
         </nav>
       </div>
@@ -442,19 +453,19 @@
           <div class="bezel">
             <span class="ear" aria-hidden="true"></span>
             <div class="screen">
-              <img src="/assets/launch/app-screenshot.jpg" width="1320" height="1864" alt="Fade bet card for a college football game, Alabama at Auburn, with Tail and Fade actions." />
+              <img src="/assets/launch/screen-09-tail-fade.jpg" width="1200" height="2607" alt="Fade bet card with Tail and Fade buttons." />
             </div>
           </div>
-          <figcaption>In-app bet card</figcaption>
+          <figcaption>Tail or Fade</figcaption>
         </figure>
         <figure class="phone">
           <div class="bezel">
             <span class="ear" aria-hidden="true"></span>
             <div class="screen">
-              <img src="/assets/launch/card-crop.jpg" width="1248" height="1832" alt="A tighter crop of a Fade bet card, Alabama at Auburn, with Tail and Fade actions." />
+              <img src="/assets/launch/screen-01-home.jpg" width="1200" height="2607" alt="Fade home screen with live scores and the Your Fade row." />
             </div>
           </div>
-          <figcaption>Tighter crop</figcaption>
+          <figcaption>Home</figcaption>
         </figure>
       </div>
     </section>
@@ -483,7 +494,7 @@
               <span class="label">What to show</span>
               <ol class="beats">
                 <li><span class="n">1</span><span>Open on you, saying the hook above, word for word.</span></li>
-                <li><span class="n">2</span><span>Screen-record these exact Wrapped screens, in this order: the intro, the category grid, then the share card. Don't design a fake recap, and don't make up stats.</span></li>
+                <li><span class="n">2</span><span>Screen-record these exact Wrapped screens, in this order: the intro, the category grid, your top teams, then the share card. Don't design a fake recap, and don't make up stats.</span></li>
                 <li><span class="n">3</span><span>Show the feed. Friends, big names, and sharp cappers, and the bet the moment they place it.</span></li>
                 <li><span class="n">4</span><span>Show <strong>Tail</strong> and <strong>Fade</strong> on a real card. Tail copies the bet. Fade bets against it.</span></li>
                 <li><span class="n">5</span><span>End on the beta. Say <strong>fade.bet/beta</strong>. Put the required disclosure on screen in the first 3 seconds.</span></li>
@@ -511,10 +522,19 @@
                   <div class="bezel">
                     <span class="ear" aria-hidden="true"></span>
                     <div class="screen">
-                      <img src="/assets/launch/wrapped-share-card.jpg" width="1320" height="2868" alt="Fade Wrapped share card: Your Wrapped. Ready to share." />
+                      <img src="/assets/launch/screen-11-wrapped-top-teams.jpg" width="1200" height="2607" alt="Fade Wrapped screen: Your teams. On repeat." />
                     </div>
                   </div>
-                  <figcaption>3 · Share card</figcaption>
+                  <figcaption>3 · Top teams</figcaption>
+                </figure>
+                <figure class="phone">
+                  <div class="bezel">
+                    <span class="ear" aria-hidden="true"></span>
+                    <div class="screen">
+                      <img src="/assets/launch/screen-08-wrapped-share.jpg" width="1200" height="2607" alt="Fade Wrapped share card." />
+                    </div>
+                  </div>
+                  <figcaption>4 · Share card</figcaption>
                 </figure>
                 <figure class="phone">
                   <div class="bezel">
@@ -579,6 +599,17 @@
                 <li><span class="n">4</span><span>Tap <strong>Tail</strong> or <strong>Fade</strong> on their bet. Tail copies it. Fade bets against it. You still place the wager at your own sportsbook.</span></li>
                 <li><span class="n">5</span><span>End on the beta. Say <strong>fade.bet/beta</strong>. Put the required disclosures on the post.</span></li>
               </ol>
+              <div class="key-shot">
+                <figure class="phone">
+                  <div class="bezel">
+                    <span class="ear" aria-hidden="true"></span>
+                    <div class="screen">
+                      <img src="/assets/launch/screen-09-tail-fade.jpg" width="1200" height="2607" alt="Fade bet card with Tail and Fade buttons." />
+                    </div>
+                  </div>
+                  <figcaption>Tail or Fade</figcaption>
+                </figure>
+              </div>
             </div>
             <div class="field">
               <span class="label">CTA</span>
@@ -700,6 +731,25 @@
       <p class="note">Use fade.bet/beta anywhere. On TikTok, Instagram, or X, you can use the short link for that channel. Those short links open the same beta. Don't send people to a sportsbook to “get Fade.”</p>
     </section>
 
+    <section class="section" id="screens">
+      <p class="kicker">From the app</p>
+      <h2>App screenshots</h2>
+      <p class="intro">Real screens. Use these, or a screen recording of the same views. Don't fake a screen, and don't change the numbers.</p>
+      <div class="gallery">
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-01-home.jpg" width="1200" height="2607" alt="Fade home screen." /></div></div><figcaption>Home</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-02-news.jpg" width="1200" height="2451" alt="Fade Media news screen." /></div></div><figcaption>News</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-03-team-rankings.jpg" width="1200" height="2607" alt="Fade team rankings screen." /></div></div><figcaption>Team rankings</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-04-player-props.jpg" width="1200" height="2607" alt="Fade player prop rankings screen." /></div></div><figcaption>Player props</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-05-team-page.jpg" width="1200" height="2607" alt="Fade team page." /></div></div><figcaption>Team pages</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-06-pnl.jpg" width="1200" height="2438" alt="Fade profile profit chart." /></div></div><figcaption>Your P&amp;L</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-07-pnl-calendar.jpg" width="1200" height="2607" alt="Fade profit and loss calendar." /></div></div><figcaption>P&amp;L calendar</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-08-wrapped-share.jpg" width="1200" height="2607" alt="Fade Wrapped share card." /></div></div><figcaption>Wrapped</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-09-tail-fade.jpg" width="1200" height="2607" alt="Fade bet card with Tail and Fade buttons." /></div></div><figcaption>Tail or Fade</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-10-fadeiq.jpg" width="1200" height="2607" alt="FadeIQ chat screen." /></div></div><figcaption>FadeIQ</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-11-wrapped-top-teams.jpg" width="1200" height="2607" alt="Fade Wrapped top teams screen." /></div></div><figcaption>Wrapped top teams</figcaption></figure>
+      </div>
+    </section>
+
     <section class="section" id="assets">
       <p class="kicker">Files</p>
       <h2>Asset kit</h2>
@@ -723,34 +773,82 @@
           <span class="asset-file">fade-logo-black-square.jpg · light backgrounds</span>
           <span class="asset-dl">Download</span>
         </a></div>
-        <div class="ticket"><a class="asset" href="/assets/launch/app-screenshot.jpg" download="app-screenshot.jpg">
-          <span class="asset-preview shot"><img src="/assets/launch/app-screenshot.jpg" alt="" width="1320" height="1864" /></span>
-          <span class="asset-name">Bet card</span>
-          <span class="asset-file">app-screenshot.jpg</span>
+        <div class="ticket"><a class="asset" href="/assets/launch/screen-01-home.jpg" download="screen-01-home.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/screen-01-home.jpg" alt="" width="1200" height="2607" /></span>
+          <span class="asset-name">Home</span>
+          <span class="asset-file">screen-01-home.jpg</span>
           <span class="asset-dl">Download</span>
         </a></div>
-        <div class="ticket"><a class="asset" href="/assets/launch/card-crop.jpg" download="card-crop.jpg">
-          <span class="asset-preview shot"><img src="/assets/launch/card-crop.jpg" alt="" width="1248" height="1832" /></span>
-          <span class="asset-name">Bet card, tighter crop</span>
-          <span class="asset-file">card-crop.jpg</span>
+        <div class="ticket"><a class="asset" href="/assets/launch/screen-02-news.jpg" download="screen-02-news.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/screen-02-news.jpg" alt="" width="1200" height="2451" /></span>
+          <span class="asset-name">News</span>
+          <span class="asset-file">screen-02-news.jpg</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/screen-03-team-rankings.jpg" download="screen-03-team-rankings.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/screen-03-team-rankings.jpg" alt="" width="1200" height="2607" /></span>
+          <span class="asset-name">Team rankings</span>
+          <span class="asset-file">screen-03-team-rankings.jpg</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/screen-04-player-props.jpg" download="screen-04-player-props.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/screen-04-player-props.jpg" alt="" width="1200" height="2607" /></span>
+          <span class="asset-name">Player props</span>
+          <span class="asset-file">screen-04-player-props.jpg</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/screen-05-team-page.jpg" download="screen-05-team-page.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/screen-05-team-page.jpg" alt="" width="1200" height="2607" /></span>
+          <span class="asset-name">Team pages</span>
+          <span class="asset-file">screen-05-team-page.jpg</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/screen-06-pnl.jpg" download="screen-06-pnl.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/screen-06-pnl.jpg" alt="" width="1200" height="2438" /></span>
+          <span class="asset-name">Your P&amp;L</span>
+          <span class="asset-file">screen-06-pnl.jpg</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/screen-07-pnl-calendar.jpg" download="screen-07-pnl-calendar.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/screen-07-pnl-calendar.jpg" alt="" width="1200" height="2607" /></span>
+          <span class="asset-name">P&amp;L calendar</span>
+          <span class="asset-file">screen-07-pnl-calendar.jpg</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/screen-08-wrapped-share.jpg" download="screen-08-wrapped-share.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/screen-08-wrapped-share.jpg" alt="" width="1200" height="2607" /></span>
+          <span class="asset-name">Wrapped</span>
+          <span class="asset-file">screen-08-wrapped-share.jpg</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/screen-09-tail-fade.jpg" download="screen-09-tail-fade.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/screen-09-tail-fade.jpg" alt="" width="1200" height="2607" /></span>
+          <span class="asset-name">Tail or Fade</span>
+          <span class="asset-file">screen-09-tail-fade.jpg</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/screen-10-fadeiq.jpg" download="screen-10-fadeiq.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/screen-10-fadeiq.jpg" alt="" width="1200" height="2607" /></span>
+          <span class="asset-name">FadeIQ</span>
+          <span class="asset-file">screen-10-fadeiq.jpg</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/screen-11-wrapped-top-teams.jpg" download="screen-11-wrapped-top-teams.jpg">
+          <span class="asset-preview shot"><img src="/assets/launch/screen-11-wrapped-top-teams.jpg" alt="" width="1200" height="2607" /></span>
+          <span class="asset-name">Wrapped top teams</span>
+          <span class="asset-file">screen-11-wrapped-top-teams.jpg</span>
           <span class="asset-dl">Download</span>
         </a></div>
         <div class="ticket"><a class="asset" href="/assets/launch/wrapped-intro.jpg" download="wrapped-intro.jpg">
           <span class="asset-preview shot"><img src="/assets/launch/wrapped-intro.jpg" alt="" width="1320" height="2611" /></span>
           <span class="asset-name">Wrapped intro</span>
-          <span class="asset-file">wrapped-intro.jpg · screen 1 of 3</span>
+          <span class="asset-file">wrapped-intro.jpg</span>
           <span class="asset-dl">Download</span>
         </a></div>
         <div class="ticket"><a class="asset" href="/assets/launch/wrapped-categories.jpg" download="wrapped-categories.jpg">
           <span class="asset-preview shot"><img src="/assets/launch/wrapped-categories.jpg" alt="" width="1320" height="2424" /></span>
           <span class="asset-name">Wrapped categories</span>
-          <span class="asset-file">wrapped-categories.jpg · screen 2 of 3</span>
-          <span class="asset-dl">Download</span>
-        </a></div>
-        <div class="ticket"><a class="asset" href="/assets/launch/wrapped-share-card.jpg" download="wrapped-share-card.jpg">
-          <span class="asset-preview shot"><img src="/assets/launch/wrapped-share-card.jpg" alt="" width="1320" height="2868" /></span>
-          <span class="asset-name">Wrapped share card</span>
-          <span class="asset-file">wrapped-share-card.jpg · screen 3 of 3</span>
+          <span class="asset-file">wrapped-categories.jpg</span>
           <span class="asset-dl">Download</span>
         </a></div>
         <div class="ticket"><a class="asset" href="/assets/launch/wrapped-overlay.mp4" download="wrapped-overlay.mp4">
