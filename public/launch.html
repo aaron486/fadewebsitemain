@@ -64,21 +64,13 @@
   .top-in {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 1rem;
     min-height: 64px;
     padding-top: env(safe-area-inset-top);
   }
   .brand { display: flex; align-items: center; text-decoration: none; }
   .brand img { display: block; height: 22px; width: auto; }
-  .tag {
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    color: var(--soft);
-    text-align: right;
-  }
   main { padding: 2.25rem 0 4.5rem; }
   .hero-grid { display: grid; gap: 2.25rem; align-items: center; }
   .kicker {
@@ -423,7 +415,6 @@
     .phones { grid-template-columns: 1fr; justify-items: center; }
     .phone { width: min(280px, 100%); }
     .phone:last-child { margin-top: 0; }
-    .tag { display: none; }
     .link-row { grid-template-columns: 1fr; gap: 0.15rem; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -438,7 +429,6 @@
     <a class="brand" href="/" aria-label="Fade home">
       <img src="/assets/launch/fade-logo-white-wide.png" alt="" width="2400" height="634" />
     </a>
-    <p class="tag">Private brief · not on the site nav</p>
   </div>
 </header>
 
