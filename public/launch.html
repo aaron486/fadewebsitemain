@@ -72,7 +72,7 @@
   .brand { display: flex; align-items: center; text-decoration: none; }
   .brand img { display: block; height: 22px; width: auto; }
   main { padding: 2.25rem 0 4.5rem; }
-  .hero-grid { display: grid; gap: 2.25rem; align-items: center; }
+  .hero-grid { display: block; }
   .kicker {
     font-size: 0.75rem;
     font-weight: 600;
@@ -136,9 +136,7 @@
     text-transform: uppercase;
   }
   .page-nav a:hover { color: var(--ink); border-color: var(--soft); }
-  .phones { display: grid; grid-template-columns: 1fr 0.86fr; gap: 0.7rem; align-items: start; }
   .phone { margin: 0; }
-  .phones > .phone:last-child { margin-top: 1.75rem; }
   .key-shot { display: flex; justify-content: center; margin-top: 1.15rem; }
   .key-shot .phone { width: min(220px, 100%); }
   .gallery {
@@ -405,14 +403,12 @@
   }
   @media (min-width: 960px) {
     .brand img { height: 26px; }
-    .hero-grid { grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr); gap: 3rem; }
     .angles { grid-template-columns: 1fr 1fr; align-items: stretch; }
     .assets { grid-template-columns: 1fr 1fr 1fr; }
     .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     h1 { font-size: 4.5rem; }
   }
   @media (max-width: 420px) {
-    .phones { grid-template-columns: 1fr; justify-items: center; }
     .phone { width: min(280px, 100%); }
     .phone:last-child { margin-top: 0; }
     .link-row { grid-template-columns: 1fr; gap: 0.15rem; }
@@ -464,26 +460,6 @@
           <a href="#screens">Screens</a>
           <a href="#assets">Assets</a>
         </nav>
-      </div>
-      <div class="phones" aria-label="App screenshots">
-        <figure class="phone">
-          <div class="bezel">
-            <span class="ear" aria-hidden="true"></span>
-            <div class="screen">
-              <img src="/assets/launch/screen-09-tail-fade.jpg" width="1200" height="2607" alt="Fade bet card with Tail and Fade buttons." />
-            </div>
-          </div>
-          <figcaption>Tail or Fade</figcaption>
-        </figure>
-        <figure class="phone">
-          <div class="bezel">
-            <span class="ear" aria-hidden="true"></span>
-            <div class="screen">
-              <img src="/assets/launch/screen-01-home.jpg" width="1200" height="2607" alt="Fade home screen with live scores and the Your Fade row." />
-            </div>
-          </div>
-          <figcaption>Home</figcaption>
-        </figure>
       </div>
     </section>
 
