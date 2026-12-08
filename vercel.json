@@ -279,6 +279,10 @@
       "destination": "/launch.html"
     },
     {
+      "source": "/ugc",
+      "destination": "/ugc.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
@@ -292,6 +296,18 @@
     },
     {
       "source": "/launch.html",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    },
+    {
+      "source": "/ugc",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    },
+    {
+      "source": "/ugc.html",
       "headers": [
         { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
       ]
