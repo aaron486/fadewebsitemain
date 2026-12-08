@@ -7,37 +7,57 @@
   "redirects": [
     {
       "source": "/tiktok",
-      "destination": "/beta?utm_source=tiktok&utm_medium=bio",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
       "statusCode": 307
     },
     {
       "source": "/ig",
-      "destination": "/beta?utm_source=instagram&utm_medium=bio",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
       "statusCode": 307
     },
     {
       "source": "/instagram",
-      "destination": "/beta?utm_source=instagram&utm_medium=bio",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
       "statusCode": 307
     },
     {
       "source": "/x",
-      "destination": "/beta?utm_source=x&utm_medium=bio",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
       "statusCode": 307
     },
     {
       "source": "/reddit",
-      "destination": "/beta?utm_source=reddit&utm_medium=social",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
       "statusCode": 307
     },
     {
       "source": "/join",
-      "destination": "/beta?utm_source=referral&utm_medium=share",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
       "statusCode": 307
     },
     {
       "source": "/about-1",
       "destination": "/about",
+      "statusCode": 307
+    },
+    {
+      "source": "/beta",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
+      "statusCode": 307
+    },
+    {
+      "source": "/beta.html",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
+      "statusCode": 307
+    },
+    {
+      "source": "/testflight",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
+      "statusCode": 307
+    },
+    {
+      "source": "/waitlist",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
       "statusCode": 307
     }
   ],
@@ -265,10 +285,6 @@
     {
       "source": "/run-of-show",
       "destination": "/ros.html"
-    },
-    {
-      "source": "/beta",
-      "destination": "/beta.html"
     },
     {
       "source": "/about",

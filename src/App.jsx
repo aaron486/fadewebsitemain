@@ -48,7 +48,9 @@ const Reveal = ({ children, delay = 0, className = "" }) => {
 const Nav = () => null;
 
 // ===== HERO =====
-const Hero = ({ onExplore }) => {
+const APP_STORE = "https://apps.apple.com/us/app/fade-bet/id6756923217";
+
+const Hero = () => {
   const videoRef = useRef(null);
   // Let the film play alone for a beat before any UI appears.
   const [show, setShow] = useState(false);
@@ -80,14 +82,14 @@ const Hero = ({ onExplore }) => {
           Your group chat, the biggest names in sports, the sharpest cappers — every bet they place, the moment they place it, all in one app.
         </p>
         <div className="hero-actions">
-          <a href="/beta" className="store-badge" aria-label="Download on the App Store">
+          <a href={APP_STORE} className="store-badge" target="_blank" rel="noopener" aria-label="Download on the App Store">
             <svg viewBox="0 0 814 1000" width="20" height="24" fill="white"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76.5 0-103.7 40.8-165.9 40.8s-105.6-57.8-155.5-127.4c-58.5-81.9-105.6-209.6-105.6-330.8 0-194.4 126.4-297.5 250.8-297.5 66.1 0 121.2 43.4 162.7 43.4 39.5 0 101.1-46 176.3-46 28.5 0 130.9 2.6 198.3 99.2zm-234-181.5c31.1-36.9 53.1-88.1 53.1-139.3 0-7.1-.6-14.3-1.9-20.1-50.6 1.9-110.8 33.7-147.1 75.8-28.5 32.4-55.1 83.6-55.1 135.5 0 7.8.6 15.7 1.3 18.2 2.6.6 6.4 1.3 10.2 1.3 45.4 0 103.5-30.4 139.5-71.4z"/></svg>
             <div className="store-badge-text">
               <span className="store-badge-small">Download on the</span>
               <span className="store-badge-big">App Store</span>
             </div>
           </a>
-          <a href="/beta" className="store-badge" aria-label="Get it on Google Play">
+          <a href={APP_STORE} className="store-badge" target="_blank" rel="noopener" aria-label="Get it on Google Play">
             <svg viewBox="30 336.7 120.9 129.2" width="22" height="22"><path fill="#FFD400" d="M119.2 421.2c15.3-8.4 27-14.8 28-15.3 3.2-1.7 6.5-6.2 0-9.7-2.1-1.2-10.5-6-28-15.5l-20.1 20.3 20.1 20.2z"/><path fill="#FF3333" d="M99.1 401.1l-64.2 64.7c1.8 .6 3.8 .2 6.2-1.1 5.4-3 54.7-30 77.1-42.3l-19.1-21.3z"/><path fill="#48FF48" d="M99.1 401.1l20.1-20.2c-22.4-12.3-71.7-39.2-77.1-42.3-2.4-1.3-4.4-1.7-6.2-1.1l63.2 63.6z"/><path fill="#3BCCFF" d="M99.1 401.1L35.9 337.5c-2.5-.8-5.1-.2-7.7 1.4-1.3.8-2.2 1.5-2.7 2.1l73.6 60.1z"/></svg>
             <div className="store-badge-text">
               <span className="store-badge-small">GET IT ON</span>
@@ -95,11 +97,6 @@ const Hero = ({ onExplore }) => {
             </div>
           </a>
         </div>
-        <div className="hero-tabs">
-          <button type="button" className="glass-tab" onClick={onExplore}>Explore the App <span className="glass-arrow">&rarr;</span></button>
-          <a className="glass-tab" href="/fademedia">Fade Media <span className="glass-arrow">&rarr;</span></a>
-        </div>
-        <a className="hero-beta-link" href="/beta">Join the beta <span aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
     </section>
@@ -303,14 +300,14 @@ const FeatureCarousel = () => {
         <div style={{textAlign:"center", padding:"0 clamp(1.5rem,5vw,4rem)", marginTop:"2rem"}}>
           <p className="hero-desc" style={{margin:"0 auto 1.5rem", maxWidth:"600px"}}>Never miss a bet — see every pick that matters, from your friends to the biggest voices in sports. Tail it, fade it, and join the conversation.</p>
           <div className="hero-actions">
-            <a href="/beta" className="store-badge" aria-label="Download on the App Store">
+            <a href={APP_STORE} className="store-badge" target="_blank" rel="noopener" aria-label="Download on the App Store">
               <svg viewBox="0 0 814 1000" width="20" height="24" fill="white"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76.5 0-103.7 40.8-165.9 40.8s-105.6-57.8-155.5-127.4c-58.5-81.9-105.6-209.6-105.6-330.8 0-194.4 126.4-297.5 250.8-297.5 66.1 0 121.2 43.4 162.7 43.4 39.5 0 101.1-46 176.3-46 28.5 0 130.9 2.6 198.3 99.2zm-234-181.5c31.1-36.9 53.1-88.1 53.1-139.3 0-7.1-.6-14.3-1.9-20.1-50.6 1.9-110.8 33.7-147.1 75.8-28.5 32.4-55.1 83.6-55.1 135.5 0 7.8.6 15.7 1.3 18.2 2.6.6 6.4 1.3 10.2 1.3 45.4 0 103.5-30.4 139.5-71.4z"/></svg>
               <div className="store-badge-text">
                 <span className="store-badge-small">Download on the</span>
                 <span className="store-badge-big">App Store</span>
               </div>
             </a>
-            <a href="/beta" className="store-badge" aria-label="Get it on Google Play">
+            <a href={APP_STORE} className="store-badge" target="_blank" rel="noopener" aria-label="Get it on Google Play">
               <svg viewBox="30 336.7 120.9 129.2" width="22" height="22"><path fill="#FFD400" d="M119.2 421.2c15.3-8.4 27-14.8 28-15.3 3.2-1.7 6.5-6.2 0-9.7-2.1-1.2-10.5-6-28-15.5l-20.1 20.3 20.1 20.2z"/><path fill="#FF3333" d="M99.1 401.1l-64.2 64.7c1.8 .6 3.8 .2 6.2-1.1 5.4-3 54.7-30 77.1-42.3l-19.1-21.3z"/><path fill="#48FF48" d="M99.1 401.1l20.1-20.2c-22.4-12.3-71.7-39.2-77.1-42.3-2.4-1.3-4.4-1.7-6.2-1.1l63.2 63.6z"/><path fill="#3BCCFF" d="M99.1 401.1L35.9 337.5c-2.5-.8-5.1-.2-7.7 1.4-1.3.8-2.2 1.5-2.7 2.1l73.6 60.1z"/></svg>
               <div className="store-badge-text">
                 <span className="store-badge-small">GET IT ON</span>
@@ -452,7 +449,7 @@ const CTA = () => (
       <h2>Welcome to<br /><span className="gradient-text">FADE</span></h2>
       <p>Sports betting isn't solo anymore. Download FADE and bet together.</p>
       <div className="cta-actions">
-        <a href="/beta" className="btn-primary" style={{ padding: "1rem 2.5rem", fontSize: "1.0625rem" }}>
+        <a href={APP_STORE} className="btn-primary" target="_blank" rel="noopener" style={{ padding: "1rem 2.5rem", fontSize: "1.0625rem" }}>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10" /><polygon points="10,8 16,12 10,16" /></svg>
           Download Today
         </a>
@@ -489,14 +486,6 @@ const Footer = () => (
 
 // ===== MAIN APP =====
 export default function FadeWebsite() {
-  const [explored, setExplored] = useState(false);
-  const handleExplore = () => {
-    setExplored(true);
-    setTimeout(() => {
-      const el = document.getElementById("explore-start");
-      if (el) el.scrollIntoView({ behavior: "smooth" });
-    }, 80);
-  };
   // Section-tied audio: unmute the full-screen video the user is scrolling
   // through, mute the rest; audio only starts once the user begins scrolling.
   useEffect(() => {
@@ -543,7 +532,7 @@ export default function FadeWebsite() {
       window.removeEventListener("touchstart", prime);
       window.removeEventListener("keydown", prime);
     };
-  }, [explored]);
+  }, []);
   return (
     <>
       <style>{`
@@ -859,9 +848,6 @@ a { color:inherit; }
 .glass-arrow { opacity:0.7; transition:transform 0.25s ease; }
 .glass-tab:hover .glass-arrow { transform:translateX(3px); }
 @media(max-width:480px) { .hero-tabs{flex-direction:column; width:100%; max-width:320px; margin-left:auto; margin-right:auto;} .glass-tab{justify-content:center;} }
-.hero-beta-link { display:inline-flex; align-items:center; gap:0.45rem; margin-top:1.15rem; font-family:'IBM Plex Mono',monospace; font-weight:700; font-size:0.78rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--slip-paper); text-decoration:none; border-bottom:1px solid rgba(244,242,234,0.45); padding-bottom:0.12rem; }
-.hero-beta-link:hover { color:#fff; border-bottom-color:#fff; }
-
 /* ===== Carbon slip tokens (source: shared/design-tokens.json · colors.slip) ===== */
 :root {
   --slip-paper:#F4F2EA;
@@ -974,16 +960,14 @@ a { color:inherit; }
       `}</style>
 
       <Nav />
-      <Hero onExplore={handleExplore} />
-      {explored && (
-        <div id="explore-start">
-          <FeatureCarousel />
-          <Compatibility />
-          <WhyFade />
+      <Hero />
+      <div id="explore-start">
+        <FeatureCarousel />
+        <Compatibility />
+        <WhyFade />
 
-          <Footer />
-        </div>
-      )}
+        <Footer />
+      </div>
     </>
   );
 }
