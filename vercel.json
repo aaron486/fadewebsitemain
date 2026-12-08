@@ -39,6 +39,26 @@
       "source": "/about-1",
       "destination": "/about",
       "statusCode": 307
+    },
+    {
+      "source": "/beta",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
+      "statusCode": 307
+    },
+    {
+      "source": "/beta.html",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
+      "statusCode": 307
+    },
+    {
+      "source": "/testflight",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
+      "statusCode": 307
+    },
+    {
+      "source": "/waitlist",
+      "destination": "https://apps.apple.com/us/app/fade-bet/id6756923217",
+      "statusCode": 307
     }
   ],
   "rewrites": [
@@ -265,10 +285,6 @@
     {
       "source": "/run-of-show",
       "destination": "/ros.html"
-    },
-    {
-      "source": "/beta",
-      "destination": "/beta.html"
     },
     {
       "source": "/about",

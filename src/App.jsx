@@ -50,45 +50,31 @@ const Nav = () => null;
 // ===== HERO =====
 const APP_STORE = "https://apps.apple.com/us/app/fade-bet/id6756923217";
 
-const StoreBadge = () => (
-  <a href={APP_STORE} className="store-badge" target="_blank" rel="noopener" aria-label="Download on the App Store">
-    <svg viewBox="0 0 814 1000" width="20" height="24" fill="white" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76.5 0-103.7 40.8-165.9 40.8s-105.6-57.8-155.5-127.4c-58.5-81.9-105.6-209.6-105.6-330.8 0-194.4 126.4-297.5 250.8-297.5 66.1 0 121.2 43.4 162.7 43.4 39.5 0 101.1-46 176.3-46 28.5 0 130.9 2.6 198.3 99.2zm-234-181.5c31.1-36.9 53.1-88.1 53.1-139.3 0-7.1-.6-14.3-1.9-20.1-50.6 1.9-110.8 33.7-147.1 75.8-28.5 32.4-55.1 83.6-55.1 135.5 0 7.8.6 15.7 1.3 18.2 2.6.6 6.4 1.3 10.2 1.3 45.4 0 103.5-30.4 139.5-71.4z"/></svg>
-    <div className="store-badge-text">
-      <span className="store-badge-small">Download on the</span>
-      <span className="store-badge-big">App Store</span>
-    </div>
-  </a>
-);
-
-const Hero = ({ onExplore }) => {
+const Hero = () => {
   const videoRef = useRef(null);
-  const [sound, setSound] = useState(false);
+  // Let the film play alone for a beat before any UI appears.
+  const [show, setShow] = useState(false);
+  useEffect(() => {
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const t = setTimeout(() => setShow(true), reduce ? 0 : 3000);
+    return () => clearTimeout(t);
+  }, []);
+  // Autoplay must start muted; the section-audio manager unmutes on scroll.
   useEffect(() => {
     const v = videoRef.current;
-    if (!v) return;
-    v.muted = true;
-    const play = v.play();
-    if (play) play.catch(() => {});
+    if (v) { v.muted = true; v.play().catch(() => {}); }
   }, []);
-  const toggleSound = () => {
-    const v = videoRef.current;
-    if (!v) return;
-    const next = !sound;
-    v.muted = !next;
-    if (next) {
-      const play = v.play();
-      if (play) play.catch(() => {});
-    }
-    setSound(next);
-  };
   return (
     <section className="hero-section" id="bet-together">
       <div className="hero-pin">
-        <div className="hero-content hero-content-in">
+        <video ref={videoRef} className="hero-video" data-audio-section autoPlay loop muted playsInline src="/assets/hero.mp4" />
+        <div className="hero-video-scrim" style={{ opacity: show ? 0.72 : 0.18 }} />
+        <div className="hero-glow" />
+        <div className={"hero-content " + (show ? "hero-content-in" : "hero-content-wait")}>
         <div className="hero-brand">
-          <img className="hero-wordmark" src="/assets/launch/fade-logo-white-wide.png" alt="Fade" width="2400" height="634" />
+          <FadeLogo height={56} />
         </div>
-        <div className="hero-eyebrow">Now on the App Store</div>
+        <div className="hero-eyebrow">Never miss a bet</div>
         <h1 className="hero-headline">
           Bet <span className="gradient-text">together.</span>
         </h1>
@@ -96,30 +82,22 @@ const Hero = ({ onExplore }) => {
           Your group chat, the biggest names in sports, the sharpest cappers — every bet they place, the moment they place it, all in one app.
         </p>
         <div className="hero-actions">
-          <StoreBadge />
+          <a href={APP_STORE} className="store-badge" target="_blank" rel="noopener" aria-label="Download on the App Store">
+            <svg viewBox="0 0 814 1000" width="20" height="24" fill="white"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76.5 0-103.7 40.8-165.9 40.8s-105.6-57.8-155.5-127.4c-58.5-81.9-105.6-209.6-105.6-330.8 0-194.4 126.4-297.5 250.8-297.5 66.1 0 121.2 43.4 162.7 43.4 39.5 0 101.1-46 176.3-46 28.5 0 130.9 2.6 198.3 99.2zm-234-181.5c31.1-36.9 53.1-88.1 53.1-139.3 0-7.1-.6-14.3-1.9-20.1-50.6 1.9-110.8 33.7-147.1 75.8-28.5 32.4-55.1 83.6-55.1 135.5 0 7.8.6 15.7 1.3 18.2 2.6.6 6.4 1.3 10.2 1.3 45.4 0 103.5-30.4 139.5-71.4z"/></svg>
+            <div className="store-badge-text">
+              <span className="store-badge-small">Download on the</span>
+              <span className="store-badge-big">App Store</span>
+            </div>
+          </a>
+          <a href={APP_STORE} className="store-badge" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+            <svg viewBox="30 336.7 120.9 129.2" width="22" height="22"><path fill="#FFD400" d="M119.2 421.2c15.3-8.4 27-14.8 28-15.3 3.2-1.7 6.5-6.2 0-9.7-2.1-1.2-10.5-6-28-15.5l-20.1 20.3 20.1 20.2z"/><path fill="#FF3333" d="M99.1 401.1l-64.2 64.7c1.8 .6 3.8 .2 6.2-1.1 5.4-3 54.7-30 77.1-42.3l-19.1-21.3z"/><path fill="#48FF48" d="M99.1 401.1l20.1-20.2c-22.4-12.3-71.7-39.2-77.1-42.3-2.4-1.3-4.4-1.7-6.2-1.1l63.2 63.6z"/><path fill="#3BCCFF" d="M99.1 401.1L35.9 337.5c-2.5-.8-5.1-.2-7.7 1.4-1.3.8-2.2 1.5-2.7 2.1l73.6 60.1z"/></svg>
+            <div className="store-badge-text">
+              <span className="store-badge-small">GET IT ON</span>
+              <span className="store-badge-big">Google Play</span>
+            </div>
+          </a>
         </div>
-        <div className="hero-tabs">
-          <button type="button" className="glass-tab" onClick={onExplore}>Explore the App <span className="glass-arrow">&rarr;</span></button>
-          <a className="glass-tab" href="/fademedia">Fade Media <span className="glass-arrow">&rarr;</span></a>
         </div>
-        </div>
-        <div className="hero-media">
-          <video
-            ref={videoRef}
-            className="hero-video"
-            autoPlay
-            loop
-            muted
-            playsInline
-            preload="auto"
-            poster="/assets/hero-bookie-poster.jpg"
-            src="/assets/hero-bookie.mp4"
-          />
-          <div className="hero-video-scrim" />
-        </div>
-        <button type="button" className="hero-sound" onClick={toggleSound} aria-pressed={sound}>
-          {sound ? "Sound on" : "Tap for sound"}
-        </button>
       </div>
     </section>
   );
@@ -322,7 +300,20 @@ const FeatureCarousel = () => {
         <div style={{textAlign:"center", padding:"0 clamp(1.5rem,5vw,4rem)", marginTop:"2rem"}}>
           <p className="hero-desc" style={{margin:"0 auto 1.5rem", maxWidth:"600px"}}>Never miss a bet — see every pick that matters, from your friends to the biggest voices in sports. Tail it, fade it, and join the conversation.</p>
           <div className="hero-actions">
-            <StoreBadge />
+            <a href={APP_STORE} className="store-badge" target="_blank" rel="noopener" aria-label="Download on the App Store">
+              <svg viewBox="0 0 814 1000" width="20" height="24" fill="white"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76.5 0-103.7 40.8-165.9 40.8s-105.6-57.8-155.5-127.4c-58.5-81.9-105.6-209.6-105.6-330.8 0-194.4 126.4-297.5 250.8-297.5 66.1 0 121.2 43.4 162.7 43.4 39.5 0 101.1-46 176.3-46 28.5 0 130.9 2.6 198.3 99.2zm-234-181.5c31.1-36.9 53.1-88.1 53.1-139.3 0-7.1-.6-14.3-1.9-20.1-50.6 1.9-110.8 33.7-147.1 75.8-28.5 32.4-55.1 83.6-55.1 135.5 0 7.8.6 15.7 1.3 18.2 2.6.6 6.4 1.3 10.2 1.3 45.4 0 103.5-30.4 139.5-71.4z"/></svg>
+              <div className="store-badge-text">
+                <span className="store-badge-small">Download on the</span>
+                <span className="store-badge-big">App Store</span>
+              </div>
+            </a>
+            <a href={APP_STORE} className="store-badge" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+              <svg viewBox="30 336.7 120.9 129.2" width="22" height="22"><path fill="#FFD400" d="M119.2 421.2c15.3-8.4 27-14.8 28-15.3 3.2-1.7 6.5-6.2 0-9.7-2.1-1.2-10.5-6-28-15.5l-20.1 20.3 20.1 20.2z"/><path fill="#FF3333" d="M99.1 401.1l-64.2 64.7c1.8 .6 3.8 .2 6.2-1.1 5.4-3 54.7-30 77.1-42.3l-19.1-21.3z"/><path fill="#48FF48" d="M99.1 401.1l20.1-20.2c-22.4-12.3-71.7-39.2-77.1-42.3-2.4-1.3-4.4-1.7-6.2-1.1l63.2 63.6z"/><path fill="#3BCCFF" d="M99.1 401.1L35.9 337.5c-2.5-.8-5.1-.2-7.7 1.4-1.3.8-2.2 1.5-2.7 2.1l73.6 60.1z"/></svg>
+              <div className="store-badge-text">
+                <span className="store-badge-small">GET IT ON</span>
+                <span className="store-badge-big">Google Play</span>
+              </div>
+            </a>
           </div>
         </div>
       </div>
@@ -459,7 +450,8 @@ const CTA = () => (
       <p>Sports betting isn't solo anymore. Download FADE and bet together.</p>
       <div className="cta-actions">
         <a href={APP_STORE} className="btn-primary" target="_blank" rel="noopener" style={{ padding: "1rem 2.5rem", fontSize: "1.0625rem" }}>
-          Download on the App Store
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10" /><polygon points="10,8 16,12 10,16" /></svg>
+          Download Today
         </a>
         <a href="https://discord.gg/3jrsnpjJ" target="_blank" rel="noopener" className="btn-secondary" style={{ padding: "1rem 2.5rem", fontSize: "1.0625rem" }}>🎮 Join Discord</a>
       </div>
@@ -494,14 +486,6 @@ const Footer = () => (
 
 // ===== MAIN APP =====
 export default function FadeWebsite() {
-  const [explored, setExplored] = useState(false);
-  const handleExplore = () => {
-    setExplored(true);
-    setTimeout(() => {
-      const el = document.getElementById("explore-start");
-      if (el) el.scrollIntoView({ behavior: "smooth" });
-    }, 80);
-  };
   // Section-tied audio: unmute the full-screen video the user is scrolling
   // through, mute the rest; audio only starts once the user begins scrolling.
   useEffect(() => {
@@ -548,7 +532,7 @@ export default function FadeWebsite() {
       window.removeEventListener("touchstart", prime);
       window.removeEventListener("keydown", prime);
     };
-  }, [explored]);
+  }, []);
   return (
     <>
       <style>{`
@@ -604,9 +588,8 @@ a { color:inherit; }
 .hero-trust span { display:inline-flex; align-items:center; gap:0.55rem; }
 .hero-trust .dot { width:5px; height:5px; border-radius:50%; background:#3b82f6; box-shadow:0 0 8px rgba(59,130,246,0.7); }
 @media(max-width:480px){ .hero-trust{gap:0.4rem 0.9rem; font-size:0.62rem;} .hero-section{min-height:auto; padding-top:36px;} }
-.hero-media { position:absolute; inset:0; z-index:0; overflow:hidden; background:#0C0D10 url("/assets/hero-bookie-poster.jpg") center / cover no-repeat; }
-.hero-video { position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:cover; object-position:center center; display:block; background-color:transparent; background-repeat:no-repeat; background-size:cover; background-position:center; }
-.hero-video-scrim { position:absolute; inset:0; z-index:1; pointer-events:none; background:rgba(12,13,16,0.58); }
+.hero-video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0; }
+.hero-video-scrim { position:absolute; inset:0; z-index:1; pointer-events:none; background:radial-gradient(ellipse 75% 65% at 50% 45%, rgba(5,5,7,0.25) 0%, rgba(5,5,7,0.7) 60%, #050507 100%); }
 .hero-content { position:relative; z-index:3; max-width:820px; padding:0 clamp(1.5rem,5vw,4rem); will-change:opacity,transform; }
 .hero-hint { position:absolute; bottom:2rem; left:50%; transform:translateX(-50%); z-index:4; display:flex; flex-direction:column; align-items:center; gap:0.6rem; color:rgba(255,255,255,0.6); font-family:'JetBrains Mono',monospace; font-size:0.65rem; letter-spacing:0.22em; text-transform:uppercase; pointer-events:none; }
 .hero-hint .mouse { width:24px; height:38px; border:2px solid rgba(255,255,255,0.4); border-radius:14px; position:relative; }
@@ -865,9 +848,6 @@ a { color:inherit; }
 .glass-arrow { opacity:0.7; transition:transform 0.25s ease; }
 .glass-tab:hover .glass-arrow { transform:translateX(3px); }
 @media(max-width:480px) { .hero-tabs{flex-direction:column; width:100%; max-width:320px; margin-left:auto; margin-right:auto;} .glass-tab{justify-content:center;} }
-.hero-beta-link { display:inline-flex; align-items:center; gap:0.45rem; margin-top:1.15rem; font-family:'IBM Plex Mono',monospace; font-weight:700; font-size:0.78rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--slip-paper); text-decoration:none; border-bottom:1px solid rgba(244,242,234,0.45); padding-bottom:0.12rem; }
-.hero-beta-link:hover { color:#fff; border-bottom-color:#fff; }
-
 /* ===== Carbon slip tokens (source: shared/design-tokens.json · colors.slip) ===== */
 :root {
   --slip-paper:#F4F2EA;
@@ -947,22 +927,6 @@ a { color:inherit; }
 #explore-start .footer svg { fill:var(--slip-carbon); }
 #explore-start .footer-bottom, #explore-start .disclaimer { color:var(--slip-soft) !important; border-color:var(--slip-line) !important; }
 
-.hero-section { background:#0C0D10 !important; }
-.hero-wordmark { display:block; height:34px; width:auto; max-width:min(260px, 72vw); }
-.hero-eyebrow { color:#2E6AFF !important; opacity:1 !important; }
-.hero-content { z-index:2; }
-@media (max-width: 720px) {
-  .hero-section { height:auto !important; }
-  .hero-pin { height:auto; min-height:0; display:flex; flex-direction:column; align-items:stretch; justify-content:flex-start; overflow:hidden; }
-  .hero-content { order:1; width:100%; max-width:100%; padding:1.4rem 1.25rem 0.35rem; }
-  .hero-media { order:2; position:relative; inset:auto; width:100%; height:auto; aspect-ratio:16/9; flex:0 0 auto; }
-  .hero-video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center center; }
-  .hero-video-scrim, .hero-glow { display:none; }
-  .hero-sound { order:3; position:relative; right:auto; bottom:auto; left:auto; transform:none; align-self:center; margin:0.85rem auto 1.35rem; }
-  .hero-actions { margin-bottom:1.1rem; }
-  .hero-headline { font-size:clamp(2.7rem, 13vw, 3.6rem); }
-}
-
 /* ===== Desktop type scale: browser text was too small ===== */
 @media (min-width: 900px) {
   .hero-sub { font-size:1.2rem !important; max-width:640px; }
@@ -996,16 +960,14 @@ a { color:inherit; }
       `}</style>
 
       <Nav />
-      <Hero onExplore={handleExplore} />
-      {explored && (
-        <div id="explore-start">
-          <FeatureCarousel />
-          <Compatibility />
-          <WhyFade />
+      <Hero />
+      <div id="explore-start">
+        <FeatureCarousel />
+        <Compatibility />
+        <WhyFade />
 
-          <Footer />
-        </div>
-      )}
+        <Footer />
+      </div>
     </>
   );
 }
