@@ -103,20 +103,20 @@ const Hero = ({ onExplore }) => {
           <a className="glass-tab" href="/fademedia">Fade Media <span className="glass-arrow">&rarr;</span></a>
         </div>
         </div>
-        <video
-          ref={videoRef}
-          className="hero-video"
-          autoPlay
-          loop
-          muted
-          playsInline
-          preload="metadata"
-          poster="/assets/hero-bookie-poster.jpg"
-          width="1280"
-          height="720"
-          src="/assets/hero-bookie.mp4"
-        />
-        <div className="hero-video-scrim" />
+        <div className="hero-media">
+          <video
+            ref={videoRef}
+            className="hero-video"
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="auto"
+            poster="/assets/hero-bookie-poster.jpg"
+            src="/assets/hero-bookie.mp4"
+          />
+          <div className="hero-video-scrim" />
+        </div>
         <button type="button" className="hero-sound" onClick={toggleSound} aria-pressed={sound}>
           {sound ? "Sound on" : "Tap for sound"}
         </button>
@@ -604,8 +604,9 @@ a { color:inherit; }
 .hero-trust span { display:inline-flex; align-items:center; gap:0.55rem; }
 .hero-trust .dot { width:5px; height:5px; border-radius:50%; background:#3b82f6; box-shadow:0 0 8px rgba(59,130,246,0.7); }
 @media(max-width:480px){ .hero-trust{gap:0.4rem 0.9rem; font-size:0.62rem;} .hero-section{min-height:auto; padding-top:36px;} }
-.hero-video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0; }
-.hero-video-scrim { position:absolute; inset:0; z-index:1; pointer-events:none; background:radial-gradient(ellipse 75% 65% at 50% 45%, rgba(5,5,7,0.25) 0%, rgba(5,5,7,0.7) 60%, #050507 100%); }
+.hero-media { position:absolute; inset:0; z-index:0; overflow:hidden; background:#0C0D10 url("/assets/hero-bookie-poster.jpg") center / cover no-repeat; }
+.hero-video { position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:cover; object-position:center center; display:block; background-color:transparent; background-repeat:no-repeat; background-size:cover; background-position:center; }
+.hero-video-scrim { position:absolute; inset:0; z-index:1; pointer-events:none; background:rgba(12,13,16,0.58); }
 .hero-content { position:relative; z-index:3; max-width:820px; padding:0 clamp(1.5rem,5vw,4rem); will-change:opacity,transform; }
 .hero-hint { position:absolute; bottom:2rem; left:50%; transform:translateX(-50%); z-index:4; display:flex; flex-direction:column; align-items:center; gap:0.6rem; color:rgba(255,255,255,0.6); font-family:'JetBrains Mono',monospace; font-size:0.65rem; letter-spacing:0.22em; text-transform:uppercase; pointer-events:none; }
 .hero-hint .mouse { width:24px; height:38px; border:2px solid rgba(255,255,255,0.4); border-radius:14px; position:relative; }
@@ -948,13 +949,14 @@ a { color:inherit; }
 
 .hero-section { background:#0C0D10 !important; }
 .hero-wordmark { display:block; height:34px; width:auto; max-width:min(260px, 72vw); }
-.hero-video-scrim { opacity:0.62; }
 .hero-eyebrow { color:#2E6AFF !important; opacity:1 !important; }
+.hero-content { z-index:2; }
 @media (max-width: 720px) {
   .hero-section { height:auto !important; }
   .hero-pin { height:auto; min-height:0; display:flex; flex-direction:column; align-items:stretch; justify-content:flex-start; overflow:hidden; }
-  .hero-content { order:1; width:100%; max-width:100%; padding:1.4rem 1.25rem 0.25rem; }
-  .hero-video { order:2; position:relative; inset:auto; width:100%; max-width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; }
+  .hero-content { order:1; width:100%; max-width:100%; padding:1.4rem 1.25rem 0.35rem; }
+  .hero-media { order:2; position:relative; inset:auto; width:100%; height:auto; aspect-ratio:16/9; flex:0 0 auto; }
+  .hero-video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center center; }
   .hero-video-scrim, .hero-glow { display:none; }
   .hero-sound { order:3; position:relative; right:auto; bottom:auto; left:auto; transform:none; align-self:center; margin:0.85rem auto 1.35rem; }
   .hero-actions { margin-bottom:1.1rem; }
