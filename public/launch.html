@@ -474,6 +474,38 @@
     h1 { font-size: 4.5rem; }
   }
   @media (max-width: 719px) {
+    main { padding-top: 1.35rem; }
+    .hero-logo { width: min(280px, 100%); margin-bottom: 0.85rem; }
+    h1 { margin-bottom: 0.85rem; }
+    .lede { margin-bottom: 0.65rem; }
+    .hero-actions {
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: stretch;
+      gap: 0.55rem;
+      margin-top: 0.9rem;
+    }
+    .hero-actions .btn-submit {
+      flex: 1 1 100%;
+      font-size: 0.82rem;
+      letter-spacing: 1px;
+      padding: 0.85rem 0.9rem;
+      min-height: 52px;
+      white-space: nowrap;
+    }
+    .hero-actions .store-badge {
+      flex: 0 0 auto;
+      width: auto;
+      margin-right: 100%;
+    }
+    .hero-actions .btn-ghost {
+      flex: 1 1 calc(50% - 0.3rem);
+      min-height: 48px;
+      padding: 0.7rem 0.4rem;
+      font-size: 0.62rem;
+      letter-spacing: 0.4px;
+      white-space: nowrap;
+    }
     .page-nav {
       flex-wrap: nowrap;
       overflow-x: auto;
@@ -484,6 +516,19 @@
       scroll-padding-inline: 1.25rem;
     }
     .page-nav::-webkit-scrollbar { display: none; }
+  }
+  @media (max-width: 359px) {
+    .hero-actions .btn-submit {
+      font-size: 0.74rem;
+      letter-spacing: 0.6px;
+      white-space: normal;
+    }
+    .hero-actions .btn-ghost {
+      flex-basis: 100%;
+      font-size: 0.72rem;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
   }
   @media (max-width: 420px) {
     .phone { width: min(280px, 100%); }
