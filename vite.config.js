@@ -3,8 +3,8 @@ import react from '@vitejs/plugin-react'
 import { resolve } from 'path'
 import { pathToFileURL } from 'url'
 
-// Serves /beta, /launch, and /api/beta during `vite` and `vite preview`.
-// Production uses Vercel: public/beta.html, public/launch.html, plus the /api/beta function.
+// Serves /beta, /launch, /ugc, and /api/beta during `vite` and `vite preview`.
+// Production uses Vercel: public/beta.html, public/launch.html, public/ugc.html, plus the /api/beta function.
 function betaDevPlugin() {
   const betaHref = pathToFileURL(resolve(__dirname, 'api/beta.js')).href
   let handlerPromise
@@ -18,7 +18,7 @@ function betaDevPlugin() {
       const q = req.url.indexOf('?')
       const path = q === -1 ? req.url : req.url.slice(0, q)
       const search = q === -1 ? '' : req.url.slice(q)
-      const pages = { '/beta': '/beta.html', '/launch': '/launch.html' }
+      const pages = { '/beta': '/beta.html', '/launch': '/launch.html', '/ugc': '/ugc.html' }
       if (pages[path]) {
         req.url = pages[path] + search
         return next()
