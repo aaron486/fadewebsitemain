@@ -151,6 +151,26 @@
   .setup-list .store-badge { margin-top: 0.7rem; }
   .setup-shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; max-width: 360px; margin-top: 1.15rem; }
   .setup-shots .phone { width: 100%; margin: 0; }
+  .sync-block { margin-top: 1.5rem; }
+  .sync-block h3 {
+    font-size: clamp(1.45rem, 3vw, 1.85rem);
+    margin: 0.25rem 0 0.55rem;
+  }
+  .sync-shots {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 1.25rem;
+    margin-top: 1.15rem;
+  }
+  .sync-shots .phone { width: min(240px, 100%); margin: 0; }
+  .sync-shots figcaption {
+    max-width: 16.5rem;
+    text-transform: none;
+    letter-spacing: 0;
+    font-weight: 500;
+    line-height: 1.45;
+  }
   .angle-shots {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -412,6 +432,14 @@
     .rules { grid-template-columns: 1fr 1fr; align-items: stretch; }
     .assets { grid-template-columns: 1fr 1fr; }
     .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .sync-shots {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      justify-items: stretch;
+      align-items: start;
+      gap: 1rem;
+    }
+    .sync-shots .phone { width: min(240px, 100%); justify-self: center; }
+    .sync-shots figcaption { max-width: none; }
   }
   @media (min-width: 900px) {
     .points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -518,9 +546,28 @@
             </a>
           </span>
         </li>
-        <li><span class="n">2</span><span>Sync your sportsbook in the app so your real bets and history pull in.</span></li>
+        <li><span class="n">2</span><span>Sync your sportsbook in the app so your real bets and history pull in. Use the three screens below.</span></li>
         <li><span class="n">3</span><span>Follow your friends and the celebrities you want to watch. Turn on alerts so you get notified when they place a bet.</span></li>
       </ol>
+      <div class="sync-block">
+        <p class="kicker">Sportsbook sync</p>
+        <h3>How to sync a sportsbook</h3>
+        <p class="intro">Open these exact screens on your own account. Don't mock a connection, and don't invent bets.</p>
+        <div class="sync-shots">
+          <figure class="phone">
+            <div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/sync-step-1-menu.png" width="1320" height="2868" alt="Fade side menu with Sportsbooks synced and Connected books." /></div></div>
+            <figcaption>1. Open the menu and tap Sportsbooks synced.</figcaption>
+          </figure>
+          <figure class="phone">
+            <div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/sync-step-2-connections.png" width="1320" height="2868" alt="Fade Connections screen with Sportsbooks, Kalshi, Sleeper, and Polymarket." /></div></div>
+            <figcaption>2. Tap Sportsbooks under Connections.</figcaption>
+          </figure>
+          <figure class="phone">
+            <div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/sync-step-3-link-sportsbook.png" width="1320" height="2868" alt="Fade Link Sportsbook screen with Add Sportsbook, Sync Now, and Share future bets publicly." /></div></div>
+            <figcaption>3. Tap Add Sportsbook to securely link your book and leave “Share future bets publicly” on, or tap Sync Now.</figcaption>
+          </figure>
+        </div>
+      </div>
       <div class="setup-shots">
         <figure class="phone">
           <div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/demo-alerts.jpeg" width="1320" height="2168" alt="Fade alerts screen: a friend posted a pick, with Tail and Fade buttons." /></div></div>
