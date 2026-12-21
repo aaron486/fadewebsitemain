@@ -179,6 +179,23 @@
     margin-top: 1.15rem;
   }
   .angle-shots .phone { width: 100%; margin: 0; }
+  .group-shots {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 1rem;
+    margin-top: 1.15rem;
+  }
+  .group-shots .phone { width: min(220px, 100%); margin: 0; }
+  .chalk-shots {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 1rem;
+    margin-top: 1.15rem;
+  }
+  .chalk-shots .phone { width: min(220px, 100%); margin: 0; }
+  .chalk-shots .shot-card { width: min(240px, 100%); margin-top: 0; }
   .notify, .shot-card { margin-top: 1.15rem; }
   .notify img, .shot-card img {
     display: block;
@@ -432,6 +449,12 @@
     .rules { grid-template-columns: 1fr 1fr; align-items: stretch; }
     .assets { grid-template-columns: 1fr 1fr; }
     .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .group-shots {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      justify-items: stretch;
+      align-items: start;
+    }
+    .group-shots .phone { width: 100%; }
     .sync-shots {
       grid-template-columns: repeat(3, minmax(0, 1fr));
       justify-items: stretch;
@@ -447,6 +470,8 @@
   @media (min-width: 960px) {
     .brand img { height: 26px; }
     .angles { grid-template-columns: 1fr 1fr; align-items: start; }
+    .group-shots { grid-template-columns: 1fr; justify-items: center; }
+    .group-shots .phone { width: min(220px, 100%); }
     .assets { grid-template-columns: 1fr 1fr 1fr; }
     .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     h1 { font-size: 4.5rem; }
@@ -568,16 +593,6 @@
           </figure>
         </div>
       </div>
-      <div class="setup-shots">
-        <figure class="phone">
-          <div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/demo-alerts.jpeg" width="1320" height="2168" alt="Fade alerts screen: a friend posted a pick, with Tail and Fade buttons." /></div></div>
-          <figcaption>Alerts</figcaption>
-        </figure>
-        <figure class="phone">
-          <div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-09-tail-fade.jpg" width="1200" height="2607" alt="Fade bet card with Tail and Fade buttons." /></div></div>
-          <figcaption>Tail or Fade</figcaption>
-        </figure>
-      </div>
     </section>
 
     <section class="section" id="angles">
@@ -615,29 +630,38 @@
               <span class="label">What to show</span>
               <ol class="beats" id="angle-1-show">
                 <li><span class="n">1</span><span>Open on you, with the hook in your own words.</span></li>
-                <li><span class="n">2</span><span>Open Fade and show friends' picks in one place. Their bets, in the app.</span></li>
-                <li><span class="n">3</span><span>Show the notification when a friend makes a pick. Use a real alert from the app. Don't invent the pick, the odds, or the result.</span></li>
-                <li><span class="n">4</span><span>Tap <strong>Tail</strong> or <strong>Fade</strong> on their bet. Tail copies it. Fade bets against it. You still place the wager at your own sportsbook.</span></li>
+                <li><span class="n">2</span><span>Open Chat and show the squad inbox. Friends' group chats, live in one place.</span></li>
+                <li><span class="n">3</span><span>Open a live squad chat and show a friend's synced bet card. Use a real card from the app. Don't invent the pick, the odds, or the result.</span></li>
+                <li><span class="n">4</span><span>Tap <strong>Tail</strong> or <strong>Fade</strong> on that card, then show the squad Board. Tail copies the bet. Fade bets against it. You still place the wager at your own sportsbook.</span></li>
                 <li><span class="n">5</span><span>Say <strong>Download the Fade Bet app now</strong>. Point viewers to the App Store: <strong>https://apps.apple.com/us/app/fade-bet/id6756923217</strong>. Put the required disclosure on screen in the first 3 seconds.</span></li>
               </ol>
-              <div class="angle-shots">
+              <div class="group-shots">
                 <figure class="phone">
                   <div class="bezel">
                     <span class="ear" aria-hidden="true"></span>
                     <div class="screen">
-                      <img src="/assets/demo-alerts.jpeg" width="1320" height="2168" alt="Fade alerts screen: a friend posted a pick, with Tail and Fade buttons." />
+                      <img src="/assets/launch/groupchat-1-inbox.jpg" width="1320" height="2442" alt="Fade Chat inbox with live squads and weekly squad recaps." />
                     </div>
                   </div>
-                  <figcaption>Friend alert</figcaption>
+                  <figcaption>Squad inbox</figcaption>
                 </figure>
                 <figure class="phone">
                   <div class="bezel">
                     <span class="ear" aria-hidden="true"></span>
                     <div class="screen">
-                      <img src="/assets/launch/screen-09-tail-fade.jpg" width="1200" height="2607" alt="Fade bet card with Tail and Fade buttons." />
+                      <img src="/assets/launch/groupchat-2-live-bet.jpg" width="1320" height="2605" alt="Fade squad chat with a live synced bet card and Tail and Fade buttons." />
                     </div>
                   </div>
-                  <figcaption>Tail or Fade</figcaption>
+                  <figcaption>Live bet in chat</figcaption>
+                </figure>
+                <figure class="phone">
+                  <div class="bezel">
+                    <span class="ear" aria-hidden="true"></span>
+                    <div class="screen">
+                      <img src="/assets/launch/groupchat-3-leaderboard.jpg" width="1320" height="2668" alt="Fade squad Board with squad record and ranked friends." />
+                    </div>
+                  </div>
+                  <figcaption>Squad board</figcaption>
                 </figure>
               </div>
             </div>
@@ -680,28 +704,29 @@
               <span class="label">What to show</span>
               <ol class="beats" id="angle-2-show">
                 <li><span class="n">1</span><span>Open on you, with the hook in your own words.</span></li>
-                <li><span class="n">2</span><span>Show a real Fade alert when a celebrity or big name places a pick. Don't invent the name, the pick, the odds, or the result.</span></li>
-                <li><span class="n">3</span><span>Open the card in the app and show the pick as it actually appears.</span></li>
+                <li><span class="n">2</span><span>Open a real celebrity or capper card in Fade. Don't invent the name, the pick, the odds, or the result.</span></li>
+                <li><span class="n">3</span><span>Show the pick as it actually appears, including the live card if the game is on.</span></li>
                 <li><span class="n">4</span><span>Tap <strong>Tail</strong> or <strong>Fade</strong>. Tail copies the bet. Fade bets against it. You still place the wager at your own sportsbook.</span></li>
                 <li><span class="n">5</span><span>Say <strong>Download the Fade Bet app now</strong>. Point viewers to the App Store: <strong>https://apps.apple.com/us/app/fade-bet/id6756923217</strong>. Put the required disclosures on the post.</span></li>
               </ol>
-              <figure class="notify">
-                <img src="/assets/solution/alert-push.jpeg" width="1320" height="271" alt="Fade lock-screen alert: a public figure placed a Patriots moneyline pick." />
-                <figcaption>Lock-screen alert</figcaption>
-              </figure>
-              <figure class="shot-card">
-                <img src="/assets/solution/alert-feed.jpeg" width="1320" height="1210" alt="Fade alerts screen with Tail and Fade on a public figure's Patriots pick." />
-                <figcaption>Celebrity alert</figcaption>
-              </figure>
-              <div class="key-shot">
+              <div class="chalk-shots">
                 <figure class="phone">
                   <div class="bezel">
                     <span class="ear" aria-hidden="true"></span>
                     <div class="screen">
-                      <img src="/assets/launch/screen-09-tail-fade.jpg" width="1200" height="2607" alt="Fade bet card with Tail and Fade buttons." />
+                      <img src="/assets/launch/celebrity-chalk-2-stoolpresidente.png" width="1320" height="2868" alt="Fade celebrity bet card for Stoolpresidente, a 4-leg NFL parlay." />
                     </div>
                   </div>
-                  <figcaption>Tail or Fade</figcaption>
+                  <figcaption>Celebrity card</figcaption>
+                </figure>
+                <figure class="phone">
+                  <div class="bezel">
+                    <span class="ear" aria-hidden="true"></span>
+                    <div class="screen">
+                      <img src="/assets/launch/celebrity-chalk-1-ferrylocks.jpg" width="1320" height="2090" alt="Live Fade bet card for ferrylocks with Tail and Fade buttons." />
+                    </div>
+                  </div>
+                  <figcaption>Live chalk card</figcaption>
                 </figure>
               </div>
             </div>
@@ -831,6 +856,10 @@
       <h2>App screenshots</h2>
       <p class="intro">Real screens. Use these, or a screen recording of the same views. Don't fake a screen, and don't change the numbers.</p>
       <div class="gallery">
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/groupchat-1-inbox.jpg" width="1320" height="2442" alt="Fade Chat inbox with live squads and weekly squad recaps." /></div></div><figcaption>Squad inbox</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/groupchat-2-live-bet.jpg" width="1320" height="2605" alt="Fade squad chat with a live synced bet card and Tail and Fade buttons." /></div></div><figcaption>Live bet in chat</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/groupchat-3-leaderboard.jpg" width="1320" height="2668" alt="Fade squad Board with squad record and ranked friends." /></div></div><figcaption>Squad board</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/celebrity-chalk-2-stoolpresidente.png" width="1320" height="2868" alt="Fade celebrity bet card for Stoolpresidente, a 4-leg NFL parlay." /></div></div><figcaption>Celebrity card</figcaption></figure>
         <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/demo-alerts.jpeg" width="1320" height="2168" alt="Fade alerts screen: a friend posted a pick, with Tail and Fade buttons." /></div></div><figcaption>Friend alerts</figcaption></figure>
         <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/teamfade/screenshot-1.jpg" width="1320" height="2703" alt="Fade feed with Tail and Fade on friends' picks." /></div></div><figcaption>Feed</figcaption></figure>
         <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-09-tail-fade.jpg" width="1200" height="2607" alt="Fade bet card with Tail and Fade buttons." /></div></div><figcaption>Tail or Fade</figcaption></figure>
