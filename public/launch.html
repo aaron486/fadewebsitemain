@@ -93,7 +93,7 @@
   .lede { color: var(--ink); max-width: 40rem; margin-bottom: 0.85rem; }
   .lede strong { font-weight: 600; }
   .soft { color: var(--soft); }
-  .hero-grid > *, .angles > *, .points > *, .rules > *, .assets > *, .disclose > *, .gallery > * { min-width: 0; }
+  .hero-grid > *, .angles > *, .points > *, .rules > *, .assets > *, .gallery > * { min-width: 0; }
   .page-nav {
     display: flex;
     flex-wrap: wrap;
@@ -256,7 +256,7 @@
   }
   .ticket-in { background: var(--card); height: 100%; padding: 1.2rem 1.2rem 1.3rem; }
   .angles .ticket, .angles .ticket-in { height: auto; }
-  .angles, .points, .rules, .assets, .disclose { display: grid; gap: 0.85rem; }
+  .angles, .points, .rules, .assets { display: grid; gap: 0.85rem; }
   .angle-top, .row-between { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
   .num {
     font-size: 0.72rem;
@@ -433,16 +433,13 @@
   .footer a { color: var(--ink); text-underline-offset: 0.18em; }
   .footer p + p { margin-top: 0.4rem; }
   .age-line { color: var(--ink); font-weight: 600; }
-  .counsel { margin: -0.2rem 0 1rem; font-size: 0.75rem; color: var(--soft); }
-  .legal { margin-top: 0.75rem; color: var(--ink); font-weight: 600; font-size: 0.92rem; line-height: 1.55; }
-  .fine { margin-top: 0.65rem; color: var(--soft); font-size: 0.82rem; }
   @media (max-width: 559px) {
     .angle-shots { grid-template-columns: 1fr; justify-items: center; }
     .angle-shots .phone { width: min(220px, 100%); }
   }
   @media (min-width: 720px) {
     .points { grid-template-columns: 1fr; }
-    .hero-actions { flex-direction: row; align-items: center; }
+    .hero-actions { flex-direction: row; flex-wrap: wrap; align-items: center; }
     .btn-submit { width: auto; min-height: 60px; padding: 1rem 1.85rem; font-size: 1.05rem; }
   }
   @media (min-width: 800px) {
@@ -477,6 +474,38 @@
     h1 { font-size: 4.5rem; }
   }
   @media (max-width: 719px) {
+    main { padding-top: 1.35rem; }
+    .hero-logo { width: min(280px, 100%); margin-bottom: 0.85rem; }
+    h1 { margin-bottom: 0.85rem; }
+    .lede { margin-bottom: 0.65rem; }
+    .hero-actions {
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: stretch;
+      gap: 0.55rem;
+      margin-top: 0.9rem;
+    }
+    .hero-actions .btn-submit {
+      flex: 1 1 100%;
+      font-size: 0.82rem;
+      letter-spacing: 1px;
+      padding: 0.85rem 0.9rem;
+      min-height: 52px;
+      white-space: nowrap;
+    }
+    .hero-actions .store-badge {
+      flex: 0 0 auto;
+      width: auto;
+      margin-right: 100%;
+    }
+    .hero-actions .btn-ghost {
+      flex: 1 1 calc(50% - 0.3rem);
+      min-height: 48px;
+      padding: 0.7rem 0.4rem;
+      font-size: 0.62rem;
+      letter-spacing: 0.4px;
+      white-space: nowrap;
+    }
     .page-nav {
       flex-wrap: nowrap;
       overflow-x: auto;
@@ -487,6 +516,19 @@
       scroll-padding-inline: 1.25rem;
     }
     .page-nav::-webkit-scrollbar { display: none; }
+  }
+  @media (max-width: 359px) {
+    .hero-actions .btn-submit {
+      font-size: 0.74rem;
+      letter-spacing: 0.6px;
+      white-space: normal;
+    }
+    .hero-actions .btn-ghost {
+      flex-basis: 100%;
+      font-size: 0.72rem;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
   }
   @media (max-width: 420px) {
     .phone { width: min(280px, 100%); }
@@ -524,6 +566,7 @@
             <span><span class="store-small">Download on the</span><span class="store-big">App Store</span></span>
           </a>
           <a class="btn btn-ghost" href="https://forms.gle/AvigYYfe9BKVSZeG6" target="_blank" rel="noopener">Submit your content</a>
+          <a class="btn btn-ghost" href="mailto:partnerships@fade.bet?subject=Fade%20Launch%20Creator%20Contract%20Request">Request contract</a>
         </div>
         <nav class="page-nav" aria-label="On this page">
           <a href="#deliverables">Deliverables</a>
@@ -552,6 +595,7 @@
             <li>Tags: tag <a href="https://www.instagram.com/fade.bet/" target="_blank" rel="noopener">@fade.bet</a> on Instagram, <a href="https://www.tiktok.com/@fade_bet" target="_blank" rel="noopener">@fade_bet</a> on TikTok, and <a href="https://x.com/fade__bet" target="_blank" rel="noopener">@fade__bet</a> on X.</li>
             <li>IG / TikTok Story link: our App Store link, <a href="https://apps.apple.com/us/app/fade-bet/id6756923217" target="_blank" rel="noopener">apps.apple.com/us/app/fade-bet/id6756923217</a>.</li>
             <li>Mentions: mention <a href="https://www.instagram.com/fade.bet/" target="_blank" rel="noopener">@fade.bet</a>, <a href="https://www.tiktok.com/@fade_bet" target="_blank" rel="noopener">@fade_bet</a>, and <a href="https://x.com/fade__bet" target="_blank" rel="noopener">@fade__bet</a>.</li>
+            <li>Use <a href="#disclosures">#FadePartner</a> in the caption only.</li>
           </ul>
         </div>
       </div>
@@ -633,7 +677,7 @@
                 <li><span class="n">2</span><span>Open Chat and show the squad inbox. Friends' group chats, live in one place.</span></li>
                 <li><span class="n">3</span><span>Open a live squad chat and show a friend's synced bet card. Use a real card from the app. Don't invent the pick, the odds, or the result.</span></li>
                 <li><span class="n">4</span><span>Tap <strong>Tail</strong> or <strong>Fade</strong> on that card, then show the squad Board. Tail copies the bet. Fade bets against it. You still place the wager at your own sportsbook.</span></li>
-                <li><span class="n">5</span><span>Say <strong>Download the Fade Bet app now</strong>. Point viewers to the App Store: <strong>https://apps.apple.com/us/app/fade-bet/id6756923217</strong>. Put the required disclosure on screen in the first 3 seconds.</span></li>
+                <li><span class="n">5</span><span>Say <strong>Download the Fade Bet app now</strong>. Point viewers to the App Store: <strong>https://apps.apple.com/us/app/fade-bet/id6756923217</strong>. Use <strong>#FadePartner</strong> in the caption only.</span></li>
               </ol>
               <div class="group-shots">
                 <figure class="phone">
@@ -707,7 +751,7 @@
                 <li><span class="n">2</span><span>Open a real celebrity or capper card in Fade. Don't invent the name, the pick, the odds, or the result.</span></li>
                 <li><span class="n">3</span><span>Show the pick as it actually appears, including the live card if the game is on.</span></li>
                 <li><span class="n">4</span><span>Tap <strong>Tail</strong> or <strong>Fade</strong>. Tail copies the bet. Fade bets against it. You still place the wager at your own sportsbook.</span></li>
-                <li><span class="n">5</span><span>Say <strong>Download the Fade Bet app now</strong>. Point viewers to the App Store: <strong>https://apps.apple.com/us/app/fade-bet/id6756923217</strong>. Put the required disclosures on the post.</span></li>
+                <li><span class="n">5</span><span>Say <strong>Download the Fade Bet app now</strong>. Point viewers to the App Store: <strong>https://apps.apple.com/us/app/fade-bet/id6756923217</strong>. Use <strong>#FadePartner</strong> in the caption only.</span></li>
               </ol>
               <div class="chalk-shots">
                 <figure class="phone">
@@ -759,7 +803,7 @@
     <section class="section" id="rules">
       <p class="kicker">Step 4 · Before you post</p>
       <h2>Do's and don'ts</h2>
-      <p class="intro">Launch is 21+ and US only. Real opinions, real bets. The required disclosure is not optional.</p>
+      <p class="intro">Launch is 21+ and US only. Real opinions, real bets. Use #FadePartner in the caption only.</p>
       <div class="rules">
         <article class="ticket do">
           <div class="ticket-in">
@@ -769,7 +813,7 @@
               <li><span class="mark"></span><span>Only show bets and results you actually placed. No edited or faked My Bets screenshots.</span></li>
               <li><span class="mark"></span><span>The audience must be <strong>mostly 21+</strong>. No college or under-21 themes. Don't put a minor on camera.</span></li>
               <li><span class="mark"></span><span><strong>United States only.</strong> Don't target states where sports betting is illegal.</span></li>
-              <li><span class="mark"></span><span>Use the <a href="#disclosures">required disclosure</a>, word for word, on screen in the first 3 seconds, and spoken or at the top of the caption. Turn on the platform's paid-partnership toggle too.</span></li>
+              <li><span class="mark"></span><span>Use <a href="#disclosures">#FadePartner</a> in the caption only.</span></li>
               <li><span class="mark"></span><span>Say Fade is a bet-tracking app, not a sportsbook, and it does not take bets.</span></li>
               <li><span class="mark"></span><span>Use the wordmark file. Don't retype FADE in another font.</span></li>
             </ul>
@@ -783,8 +827,7 @@
               <li><span class="mark"></span><span><strong>Never invent odds, lines, scores, results, or records.</strong> If you didn't place it, don't show it.</span></li>
               <li><span class="mark"></span><span>Don't say Fade books the bet, pays winners, or is a sportsbook.</span></li>
               <li><span class="mark"></span><span>No third-party sportsbook branding or bet slips in a paid post unless Fade approves.</span></li>
-              <li><span class="mark"></span><span>Don't use #sp, #collab, or #partner. <strong>#ad</strong> or “Paid partnership with Fade” comes first.</span></li>
-              <li><span class="mark"></span><span>Don't use the CFTC name or logo except in the prediction-market line, and only when that line applies. For now, stick to sports picks unless Fade approves otherwise.</span></li>
+              <li><span class="mark"></span><span>Don't put <strong>#FadePartner</strong> on screen. Caption only.</span></li>
               <li><span class="mark"></span><span>Don't boost or Spark Ad a post without checking with Fade first.</span></li>
             </ul>
           </div>
@@ -794,29 +837,11 @@
 
     <section class="section" id="disclosures">
       <p class="kicker">Step 5 · On every post</p>
-      <h2>Required disclosures</h2>
-      <p class="counsel">Draft pending review by outside counsel.</p>
-      <div class="disclose">
-        <article class="ticket">
-          <div class="ticket-in">
-            <span class="num">Required on every post</span>
-            <p class="legal" id="disclaimer-line">#ad – Paid partnership with Fade. 21+ only. Fade is a bet-tracking app, not a sportsbook, and does not take bets. Gambling problem? Call 1-800-GAMBLER.</p>
-            <div class="actions">
-              <button type="button" class="copy" data-copy="#ad – Paid partnership with Fade. 21+ only. Fade is a bet-tracking app, not a sportsbook, and does not take bets. Gambling problem? Call 1-800-GAMBLER." aria-live="polite">Copy line</button>
-            </div>
-            <p class="fine">On-screen text in the first 3 seconds, plus spoken or at the top of the caption. Also turn on the platform toggle: TikTok Content disclosure / Paid partnership, Instagram Paid partnership label, or the X Paid partnership label. Use both the on-screen line and the toggle. #ad or “Paid partnership with Fade” must come first. #sp, #collab, and #partner are not acceptable.</p>
-          </div>
-        </article>
-        <article class="ticket">
-          <div class="ticket-in">
-            <span class="num">Prediction markets only</span>
-            <p class="fine" style="margin-top:0.75rem">Only when a post shows or mentions a prediction-market or event-contract pick (Kalshi, Polymarket, Robinhood event contracts, and the like). On screen, plus the caption. For now, stick to sports picks unless Fade approves otherwise. Never use the CFTC name or logo any other way.</p>
-            <p class="legal" id="cftc-disclosure">Fade does not offer, sell or execute event contracts and is not registered with or endorsed by the CFTC. Picks shown are not financial or trading advice. Trading event contracts involves substantial risk of loss.</p>
-            <div class="actions">
-              <button type="button" class="copy" data-copy="Fade does not offer, sell or execute event contracts and is not registered with or endorsed by the CFTC. Picks shown are not financial or trading advice. Trading event contracts involves substantial risk of loss." aria-live="polite">Copy line</button>
-            </div>
-          </div>
-        </article>
+      <h2>Disclosures</h2>
+      <p class="intro">Use <strong>#FadePartner</strong> in the caption only.</p>
+      <div class="line-box">
+        <p id="disclaimer-line">#FadePartner</p>
+        <button type="button" class="copy" data-copy="#FadePartner" aria-live="polite">Copy #FadePartner</button>
       </div>
     </section>
 
