@@ -154,12 +154,13 @@
   .angle-shots {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
     gap: 0.85rem;
     margin-top: 1.15rem;
   }
   .angle-shots .phone { width: 100%; margin: 0; }
-  .notify { margin-top: 1.15rem; }
-  .notify img {
+  .notify, .shot-card { margin-top: 1.15rem; }
+  .notify img, .shot-card img {
     display: block;
     width: 100%;
     height: auto;
@@ -167,6 +168,8 @@
     border-radius: 16px;
     background: #000;
   }
+  .shot-card { width: min(280px, 100%); margin-left: auto; margin-right: auto; }
+  .gallery .shot-card { width: 100%; margin: 0; align-self: start; }
   .bezel {
     background: linear-gradient(165deg, #2A2D34 0%, #14161A 42%, #1D1F24 100%);
     border: 1px solid var(--line);
@@ -305,6 +308,8 @@
     border-color: var(--tail);
     color: #fff;
     font-size: 1rem;
+    text-align: center;
+    white-space: normal;
   }
   .btn-ghost { background: rgba(46, 106, 255, 0.2); color: var(--ink); }
   .copy {
@@ -636,15 +641,19 @@
                 <img src="/assets/solution/alert-push.jpeg" width="1320" height="271" alt="Fade lock-screen alert: a public figure placed a Patriots moneyline pick." />
                 <figcaption>Lock-screen alert</figcaption>
               </figure>
+              <figure class="shot-card">
+                <img src="/assets/solution/alert-feed.jpeg" width="1320" height="1210" alt="Fade alerts screen with Tail and Fade on a public figure's Patriots pick." />
+                <figcaption>Celebrity alert</figcaption>
+              </figure>
               <div class="key-shot">
                 <figure class="phone">
                   <div class="bezel">
                     <span class="ear" aria-hidden="true"></span>
                     <div class="screen">
-                      <img src="/assets/solution/alert-feed.jpeg" width="1320" height="1210" alt="Fade alerts screen with Tail and Fade on a public figure's Patriots pick." />
+                      <img src="/assets/launch/screen-09-tail-fade.jpg" width="1200" height="2607" alt="Fade bet card with Tail and Fade buttons." />
                     </div>
                   </div>
-                  <figcaption>Celebrity alert</figcaption>
+                  <figcaption>Tail or Fade</figcaption>
                 </figure>
               </div>
             </div>
@@ -775,7 +784,7 @@
       <p class="intro">Real screens. Use these, or a screen recording of the same views. Don't fake a screen, and don't change the numbers.</p>
       <div class="gallery">
         <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/demo-alerts.jpeg" width="1320" height="2168" alt="Fade alerts screen: a friend posted a pick, with Tail and Fade buttons." /></div></div><figcaption>Friend alerts</figcaption></figure>
-        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/solution/alert-feed.jpeg" width="1320" height="1210" alt="Fade alerts screen with Tail and Fade on a public figure's Patriots pick." /></div></div><figcaption>Celebrity alert</figcaption></figure>
+        <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/teamfade/screenshot-1.jpg" width="1320" height="2703" alt="Fade feed with Tail and Fade on friends' picks." /></div></div><figcaption>Feed</figcaption></figure>
         <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-09-tail-fade.jpg" width="1200" height="2607" alt="Fade bet card with Tail and Fade buttons." /></div></div><figcaption>Tail or Fade</figcaption></figure>
         <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-02-news.jpg" width="1200" height="2451" alt="Fade Media news screen." /></div></div><figcaption>News</figcaption></figure>
         <figure class="phone"><div class="bezel"><span class="ear" aria-hidden="true"></span><div class="screen"><img src="/assets/launch/screen-03-team-rankings.jpg" width="1200" height="2607" alt="Fade team rankings screen." /></div></div><figcaption>Team rankings</figcaption></figure>
