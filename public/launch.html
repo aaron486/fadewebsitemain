@@ -93,7 +93,7 @@
   .lede { color: var(--ink); max-width: 40rem; margin-bottom: 0.85rem; }
   .lede strong { font-weight: 600; }
   .soft { color: var(--soft); }
-  .hero-grid > *, .angles > *, .points > *, .rules > *, .assets > *, .gallery > * { min-width: 0; }
+  .hero-grid > *, .angles > *, .points > *, .examples > *, .rules > *, .assets > *, .gallery > * { min-width: 0; }
   .page-nav {
     display: flex;
     flex-wrap: wrap;
@@ -256,7 +256,32 @@
   }
   .ticket-in { background: var(--card); height: 100%; padding: 1.2rem 1.2rem 1.3rem; }
   .angles .ticket, .angles .ticket-in { height: auto; }
-  .angles, .points, .rules, .assets { display: grid; gap: 0.85rem; }
+  .angles, .points, .examples, .rules, .assets { display: grid; gap: 0.85rem; }
+  .example {
+    display: block;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
+  }
+  .example:hover .example-handle { color: var(--tail-ink); }
+  .example:focus-visible { outline-offset: 4px; }
+  .example-handle {
+    display: block;
+    margin-top: 0.85rem;
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+  }
+  .example-open {
+    display: inline-flex;
+    margin-top: 0.7rem;
+    color: var(--tail-ink);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
   .angle-top, .row-between { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
   .num {
     font-size: 0.72rem;
@@ -439,6 +464,7 @@
   }
   @media (min-width: 720px) {
     .points { grid-template-columns: 1fr; }
+    .examples { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .hero-actions { flex-direction: row; flex-wrap: wrap; align-items: center; }
     .btn-submit { width: auto; min-height: 60px; padding: 1rem 1.85rem; font-size: 1.05rem; }
   }
@@ -573,6 +599,7 @@
           <a href="#setup">Setup</a>
           <a href="#angles">Angles</a>
           <a href="#points">Talking points</a>
+          <a href="#examples">Examples</a>
           <a href="#rules">Rules</a>
           <a href="#disclosures">Disclosures</a>
           <a href="#links">Links</a>
@@ -797,6 +824,115 @@
         <article class="ticket point"><div class="ticket-in"><p class="point-line">Tail or Fade the most chalked celebrities in one tap, instead of copying slips pick by pick.</p></div></article>
         <article class="ticket point"><div class="ticket-in"><p class="point-line">Track verified bets across sportsbooks and prediction markets like Kalshi and Sleeper, all in one place.</p></div></article>
         <article class="ticket point"><div class="ticket-in"><p class="point-line">Fade is a bet-tracking app, not a sportsbook. It does not take bets. You still place the wager at your own book.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="examples">
+      <p class="kicker">Reference videos</p>
+      <h2>Examples</h2>
+      <p class="hook-note">These are to draw inspiration from — use Fade branding and themes.</p>
+      <p class="intro">Watch these for format, pacing, and energy. Film with Fade's own branding, app screens, and themes.</p>
+      <div class="examples">
+        <a class="ticket example" href="https://www.tiktok.com/@walkemdownrisse/video/7697708758159379726" target="_blank" rel="noopener">
+          <div class="ticket-in">
+            <div class="angle-top">
+              <span class="num">01</span>
+              <span class="badge">TikTok</span>
+            </div>
+            <span class="example-handle">@walkemdownrisse</span>
+            <span class="example-open">Watch on TikTok</span>
+          </div>
+        </a>
+        <a class="ticket example" href="https://www.tiktok.com/@shepshotit1/video/7667649319536692510" target="_blank" rel="noopener">
+          <div class="ticket-in">
+            <div class="angle-top">
+              <span class="num">02</span>
+              <span class="badge">TikTok</span>
+            </div>
+            <span class="example-handle">@shepshotit1</span>
+            <span class="example-open">Watch on TikTok</span>
+          </div>
+        </a>
+        <a class="ticket example" href="https://www.tiktok.com/@isabellabayleee/video/7633202786007551262" target="_blank" rel="noopener">
+          <div class="ticket-in">
+            <div class="angle-top">
+              <span class="num">03</span>
+              <span class="badge">TikTok</span>
+            </div>
+            <span class="example-handle">@isabellabayleee</span>
+            <span class="example-open">Watch on TikTok</span>
+          </div>
+        </a>
+        <a class="ticket example" href="https://www.tiktok.com/@erinkatedolan/video/7286637605972675883" target="_blank" rel="noopener">
+          <div class="ticket-in">
+            <div class="angle-top">
+              <span class="num">04</span>
+              <span class="badge">TikTok</span>
+            </div>
+            <span class="example-handle">@erinkatedolan</span>
+            <span class="example-open">Watch on TikTok</span>
+          </div>
+        </a>
+        <a class="ticket example" href="https://www.tiktok.com/@domorethinkless_/video/7609116052340886797" target="_blank" rel="noopener">
+          <div class="ticket-in">
+            <div class="angle-top">
+              <span class="num">05</span>
+              <span class="badge">TikTok</span>
+            </div>
+            <span class="example-handle">@domorethinkless_</span>
+            <span class="example-open">Watch on TikTok</span>
+          </div>
+        </a>
+        <a class="ticket example" href="https://www.tiktok.com/@connor.burns3/video/7398620119770926366" target="_blank" rel="noopener">
+          <div class="ticket-in">
+            <div class="angle-top">
+              <span class="num">06</span>
+              <span class="badge">TikTok</span>
+            </div>
+            <span class="example-handle">@connor.burns3</span>
+            <span class="example-open">Watch on TikTok</span>
+          </div>
+        </a>
+        <a class="ticket example" href="https://www.tiktok.com/@courtsreports/video/7284431990575680810" target="_blank" rel="noopener">
+          <div class="ticket-in">
+            <div class="angle-top">
+              <span class="num">07</span>
+              <span class="badge">TikTok</span>
+            </div>
+            <span class="example-handle">@courtsreports</span>
+            <span class="example-open">Watch on TikTok</span>
+          </div>
+        </a>
+        <a class="ticket example" href="https://www.tiktok.com/@bears.walterpicks/video/7269851770770165038" target="_blank" rel="noopener">
+          <div class="ticket-in">
+            <div class="angle-top">
+              <span class="num">08</span>
+              <span class="badge">TikTok</span>
+            </div>
+            <span class="example-handle">@bears.walterpicks</span>
+            <span class="example-open">Watch on TikTok</span>
+          </div>
+        </a>
+        <a class="ticket example" href="https://www.tiktok.com/@masonpatrickmedia/video/7433838193931226398" target="_blank" rel="noopener">
+          <div class="ticket-in">
+            <div class="angle-top">
+              <span class="num">09</span>
+              <span class="badge">TikTok</span>
+            </div>
+            <span class="example-handle">@masonpatrickmedia</span>
+            <span class="example-open">Watch on TikTok</span>
+          </div>
+        </a>
+        <a class="ticket example" href="https://www.tiktok.com/@john.anto/video/7570873237412793631" target="_blank" rel="noopener">
+          <div class="ticket-in">
+            <div class="angle-top">
+              <span class="num">10</span>
+              <span class="badge">TikTok</span>
+            </div>
+            <span class="example-handle">@john.anto</span>
+            <span class="example-open">Watch on TikTok</span>
+          </div>
+        </a>
       </div>
     </section>
 
