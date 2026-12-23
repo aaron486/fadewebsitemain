@@ -89,42 +89,43 @@ function rosterGatePlugin() {
   }
 }
 
-// Serves /beta, /launch, and /api/beta during `vite` and `vite preview`.
-// Production uses Vercel: public/beta.html, public/launch.html, plus the /api/beta function.
-function betaDevPlugin() {
-  const betaHref = pathToFileURL(resolve(__dirname, 'api/beta.js')).href
-  let handlerPromise
-  const loadHandler = () => {
-    if (!handlerPromise) handlerPromise = import(betaHref).then((mod) => mod.default)
-    return handlerPromise
-  }
+// Serves /launch during `vite` and `vite preview`.
+// /beta, /testflight, /waitlist, and the bio short links redirect to the App Store,
+// matching vercel.json. Production uses Vercel: public/launch.html.
+function launchDevPlugin() {
+  const appStore = 'https://apps.apple.com/us/app/fade-bet/id6756923217'
+  const storeRedirects = new Set([
+    '/beta',
+    '/beta.html',
+    '/testflight',
+    '/waitlist',
+    '/tiktok',
+    '/ig',
+    '/instagram',
+    '/x',
+    '/reddit',
+    '/join',
+  ])
   const attach = (server) => {
-    server.middlewares.use(async (req, res, next) => {
+    server.middlewares.use((req, res, next) => {
       if (!req.url) return next()
       const q = req.url.indexOf('?')
       const path = q === -1 ? req.url : req.url.slice(0, q)
       const search = q === -1 ? '' : req.url.slice(q)
-      const pages = { '/beta': '/beta.html', '/launch': '/launch.html' }
-      if (pages[path]) {
-        req.url = pages[path] + search
-        return next()
+      if (storeRedirects.has(path)) {
+        res.statusCode = 307
+        res.setHeader('Location', appStore)
+        res.end()
+        return
       }
-      if (path !== '/api/beta') return next()
-      try {
-        const handler = await loadHandler()
-        await handler(req, res)
-      } catch (err) {
-        console.error(err)
-        if (!res.headersSent) {
-          res.statusCode = 500
-          res.setHeader('Content-Type', 'application/json; charset=utf-8')
-          res.end(JSON.stringify({ ok: false }))
-        }
+      if (path === '/launch') {
+        req.url = '/launch.html' + search
       }
+      next()
     })
   }
   return {
-    name: 'fade-beta-dev',
+    name: 'fade-launch-dev',
     configureServer: attach,
     configurePreviewServer: attach,
   }
@@ -133,7 +134,7 @@ function betaDevPlugin() {
 // Multi-entry: the marketing site (index.html) and the standalone
 // deck builder tool (deck.html) build independently and never interfere.
 export default defineConfig({
-  plugins: [react(), fadeMediaRedirectPlugin(), rosterGatePlugin(), betaDevPlugin()],
+  plugins: [react(), fadeMediaRedirectPlugin(), rosterGatePlugin(), launchDevPlugin()],
   build: {
     rollupOptions: {
       input: {
