@@ -39,6 +39,46 @@
       "source": "/about-1",
       "destination": "/about",
       "statusCode": 307
+    },
+    {
+      "source": "/fademedia",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/fademedia.html",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/fade-media",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/fade-media.html",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/article",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/article.html",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/gate",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/gate.html",
+      "destination": "/",
+      "statusCode": 307
     }
   ],
   "rewrites": [
@@ -129,22 +169,6 @@
     {
       "source": "/dk1",
       "destination": "/dk1.html"
-    },
-    {
-      "source": "/gate",
-      "destination": "/gate.html"
-    },
-    {
-      "source": "/article",
-      "destination": "/article.html"
-    },
-    {
-      "source": "/fade-media",
-      "destination": "/fademedia.html"
-    },
-    {
-      "source": "/fademedia",
-      "destination": "/fademedia.html"
     },
     {
       "source": "/case-studies",

@@ -97,7 +97,6 @@ const Hero = ({ onExplore }) => {
         </div>
         <div className="hero-tabs">
           <button type="button" className="glass-tab" onClick={onExplore}>Explore the App <span className="glass-arrow">&rarr;</span></button>
-          <a className="glass-tab" href="/fademedia">Fade Media <span className="glass-arrow">&rarr;</span></a>
         </div>
         <a className="hero-beta-link" href="/beta">Join the beta <span aria-hidden="true">&rarr;</span></a>
         </div>

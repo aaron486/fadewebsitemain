@@ -3,6 +3,37 @@ import react from '@vitejs/plugin-react'
 import { resolve } from 'path'
 import { pathToFileURL } from 'url'
 
+// Old Fade Media URLs redirect home during `vite` and `vite preview`.
+// Production uses the matching redirects in vercel.json.
+function fadeMediaRedirectPlugin() {
+  const gone = new Set([
+    '/fademedia',
+    '/fademedia.html',
+    '/fade-media',
+    '/fade-media.html',
+    '/article',
+    '/article.html',
+    '/gate',
+    '/gate.html',
+  ])
+  const attach = (server) => {
+    server.middlewares.use((req, res, next) => {
+      if (!req.url) return next()
+      const q = req.url.indexOf('?')
+      const path = q === -1 ? req.url : req.url.slice(0, q)
+      if (!gone.has(path)) return next()
+      res.statusCode = 307
+      res.setHeader('Location', '/')
+      res.end()
+    })
+  }
+  return {
+    name: 'fade-media-redirects',
+    configureServer: attach,
+    configurePreviewServer: attach,
+  }
+}
+
 // Serves /beta, /launch, and /api/beta during `vite` and `vite preview`.
 // Production uses Vercel: public/beta.html, public/launch.html, plus the /api/beta function.
 function betaDevPlugin() {
@@ -47,7 +78,7 @@ function betaDevPlugin() {
 // Multi-entry: the marketing site (index.html) and the standalone
 // deck builder tool (deck.html) build independently and never interfere.
 export default defineConfig({
-  plugins: [react(), betaDevPlugin()],
+  plugins: [react(), fadeMediaRedirectPlugin(), betaDevPlugin()],
   build: {
     rollupOptions: {
       input: {
