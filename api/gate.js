@@ -1,4 +1,4 @@
-// Validates the Fade Media access code and sets the gate cookie.
+// Validates the roster access code and sets the gate cookie.
 const CODE = 'fade2026';
 
 function fields(req) {
@@ -13,8 +13,8 @@ function fields(req) {
 export default function handler(req, res) {
   const f = req.method === 'POST' ? fields(req) : (req.query || {});
   const code = String(f.code || '').replace(/[^a-z0-9]/gi, '').toLowerCase();
-  let next = String(f.next || '/fademedia');
-  if (!next.startsWith('/') || next.startsWith('//')) next = '/fademedia';
+  let next = String(f.next || '/roster');
+  if (!next.startsWith('/') || next.startsWith('//')) next = '/roster';
 
   if (code === CODE) {
     res.setHeader('Set-Cookie', 'fmgate=ok; Path=/; Max-Age=604800; SameSite=Lax');

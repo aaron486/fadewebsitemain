@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Fade Media</title>
+<title>The Roster</title>
 <meta name="theme-color" content="#9E1B1E" />
 <meta name="robots" content="noindex" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -26,11 +26,11 @@ button:hover { background:#7E1517; }
 <body>
   <div class="in">
     <div class="kick">Restricted desk</div>
-    <h1>Fade Media requires a code.</h1>
+    <h1>The Roster requires a code.</h1>
     <p>Enter the access code to open the desk.</p>
     <form action="/api/gate" method="POST">
       <input type="text" name="code" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" autofocus />
-      <input type="hidden" name="next" id="nextField" value="/fademedia" />
+      <input type="hidden" name="next" id="nextField" value="/roster" />
       <button type="submit">Open the desk</button>
     </form>
     <div class="err" id="err"></div>
