@@ -69,16 +69,6 @@
       "source": "/article.html",
       "destination": "/",
       "statusCode": 307
-    },
-    {
-      "source": "/gate",
-      "destination": "/",
-      "statusCode": 307
-    },
-    {
-      "source": "/gate.html",
-      "destination": "/",
-      "statusCode": 307
     }
   ],
   "rewrites": [
@@ -101,6 +91,10 @@
     {
       "source": "/roster",
       "destination": "/roster.html"
+    },
+    {
+      "source": "/gate",
+      "destination": "/gate.html"
     },
     {
       "source": "/teamfade",
