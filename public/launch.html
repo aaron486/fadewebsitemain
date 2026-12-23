@@ -439,8 +439,16 @@
   .asset-preview.light { background: #F5F6F8; }
   .asset-preview img { width: 78%; height: 70%; object-fit: contain; }
   .asset-preview.shot img { width: auto; height: 92%; }
+  .asset-preview.story {
+    aspect-ratio: 9 / 16;
+    width: min(280px, 100%);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .asset-preview.story img { width: 100%; height: 100%; object-fit: contain; }
   .asset-name { font-weight: 600; font-size: 0.86rem; }
   .asset-file { color: var(--soft); font-size: 0.72rem; margin-top: 0.15rem; overflow-wrap: anywhere; }
+  .asset-note { color: var(--soft); font-size: 0.78rem; margin-top: 0.35rem; }
   .asset-dl {
     margin-top: 0.55rem;
     color: var(--tail-ink);
@@ -449,6 +457,8 @@
     letter-spacing: 1.5px;
     text-transform: uppercase;
   }
+  .assets-stories { display: grid; gap: 0.85rem; margin-top: 0.85rem; }
+  .assets-stories > * { min-width: 0; }
   .footer {
     border-top: 1px solid var(--line);
     padding: 1.4rem 0 calc(1.6rem + env(safe-area-inset-bottom));
@@ -467,6 +477,7 @@
     .examples { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .hero-actions { flex-direction: row; flex-wrap: wrap; align-items: center; }
     .btn-submit { width: auto; min-height: 60px; padding: 1rem 1.85rem; font-size: 1.05rem; }
+    .assets-stories { grid-template-columns: 1fr 1fr; }
   }
   @media (min-width: 800px) {
     .rules { grid-template-columns: 1fr 1fr; align-items: stretch; }
@@ -496,6 +507,7 @@
     .group-shots { grid-template-columns: 1fr; justify-items: center; }
     .group-shots .phone { width: min(220px, 100%); }
     .assets { grid-template-columns: 1fr 1fr 1fr; }
+    .asset-preview.story { width: min(300px, 100%); }
     .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     h1 { font-size: 4.5rem; }
   }
@@ -1016,6 +1028,7 @@
     <section class="section" id="assets">
       <p class="kicker">Files</p>
       <h2>Asset kit</h2>
+      <p class="intro">Logos for overlays, plus 9:16 Instagram Story graphics. On each Story, drop your App Store link sticker where the arrow points.</p>
       <div class="assets">
         <div class="ticket"><a class="asset" href="/assets/launch/fade-logo-white-wide.png" download="fade-logo-white-wide.png">
           <span class="asset-preview"><img src="/assets/launch/fade-logo-white-wide.png" alt="" width="2400" height="634" /></span>
@@ -1033,6 +1046,22 @@
           <span class="asset-preview light"><img src="/assets/launch/fade-logo-black-square.jpg" alt="" width="2083" height="2083" /></span>
           <span class="asset-name">Square lockup</span>
           <span class="asset-file">fade-logo-black-square.jpg · light backgrounds</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+      </div>
+      <div class="assets-stories">
+        <div class="ticket"><a class="asset" href="/assets/launch/story-whos-riding.png" download="story-whos-riding.png">
+          <span class="asset-preview story"><img src="/assets/launch/story-whos-riding.png" alt="Instagram Story graphic: Who's riding with you? Track bets across sportsbooks. Tail or fade your friends' picks." width="1080" height="1920" /></span>
+          <span class="asset-name">IG Story — Who's riding with you?</span>
+          <span class="asset-file">story-whos-riding.png · 9:16 Instagram Story</span>
+          <span class="asset-note">Drop the App Store link sticker where the arrow points.</span>
+          <span class="asset-dl">Download</span>
+        </a></div>
+        <div class="ticket"><a class="asset" href="/assets/launch/story-group-chat.png" download="story-group-chat.png">
+          <span class="asset-preview story"><img src="/assets/launch/story-group-chat.png" alt="Instagram Story graphic: A bet tracker for your group chat. Sync your sportsbook, see friends' picks and check the group leaderboard." width="1080" height="1920" /></span>
+          <span class="asset-name">IG Story — Bet tracker for your group chat</span>
+          <span class="asset-file">story-group-chat.png · 9:16 Instagram Story</span>
+          <span class="asset-note">Drop the App Store link sticker where the arrow points.</span>
           <span class="asset-dl">Download</span>
         </a></div>
       </div>
